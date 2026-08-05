@@ -1,0 +1,306 @@
+[
+  {
+    "selector": "html > body > header > div:nth-of-type(2) > button:nth-of-type(1)",
+    "tag": "button",
+    "role": "button",
+    "name": "Change text size",
+    "href": null,
+    "type": null,
+    "disabled": false,
+    "bbox": {
+      "x": 1302.40625,
+      "y": 9.5,
+      "viewport_x": 1302.40625,
+      "viewport_y": 9.5,
+      "width": 36,
+      "height": 36
+    },
+    "edge_anchored": null,
+    "near_edge": [
+      "top"
+    ],
+    "in_viewport": true
+  },
+  {
+    "selector": "html > body > header > div:nth-of-type(2) > button:nth-of-type(2)",
+    "tag": "button",
+    "role": "button",
+    "name": "Open settings",
+    "href": null,
+    "type": null,
+    "disabled": false,
+    "bbox": {
+      "x": 1346.40625,
+      "y": 9.5,
+      "viewport_x": 1346.40625,
+      "viewport_y": 9.5,
+      "width": 36,
+      "height": 36
+    },
+    "edge_anchored": null,
+    "near_edge": [
+      "top"
+    ],
+    "in_viewport": true
+  },
+  {
+    "selector": "html > body > main > section:nth-of-type(1) > input",
+    "tag": "input",
+    "role": "textbox",
+    "name": "Search the web or ask a question",
+    "href": null,
+    "type": "text",
+    "disabled": false,
+    "bbox": {
+      "x": 376.640625,
+      "y": 93,
+      "viewport_x": 376.640625,
+      "viewport_y": 93,
+      "width": 628.359375,
+      "height": 38
+    },
+    "edge_anchored": null,
+    "near_edge": null,
+    "in_viewport": true
+  },
+  {
+    "selector": "html > body > main > section:nth-of-type(1) > button:nth-of-type(1)",
+    "tag": "button",
+    "role": "button",
+    "name": "Voice search",
+    "href": null,
+    "type": null,
+    "disabled": false,
+    "bbox": {
+      "x": 1015,
+      "y": 96,
+      "viewport_x": 1015,
+      "viewport_y": 96,
+      "width": 32,
+      "height": 32
+    },
+    "edge_anchored": null,
+    "near_edge": null,
+    "in_viewport": true
+  },
+  {
+    "selector": "html > body > main > section:nth-of-type(1) > button:nth-of-type(2)",
+    "tag": "button",
+    "role": "button",
+    "name": "Image search",
+    "href": null,
+    "type": null,
+    "disabled": false,
+    "bbox": {
+      "x": 1057,
+      "y": 96,
+      "viewport_x": 1057,
+      "viewport_y": 96,
+      "width": 32,
+      "height": 32
+    },
+    "edge_anchored": null,
+    "near_edge": null,
+    "in_viewport": true
+  },
+  {
+    "selector": "html > body > main > nav > a:nth-of-type(1)",
+    "tag": "a",
+    "role": "link",
+    "name": "MMail",
+    "href": "#",
+    "type": null,
+    "disabled": false,
+    "bbox": {
+      "x": 340,
+      "y": 160,
+      "viewport_x": 340,
+      "viewport_y": 160,
+      "width": 98.28125,
+      "height": 77
+    },
+    "edge_anchored": null,
+    "near_edge": null,
+    "in_viewport": true
+  },
+  {
+    "selector": "html > body > main > nav > a:nth-of-type(2)",
+    "tag": "a",
+    "role": "link",
+    "name": "CCalendar",
+    "href": "#",
+    "type": null,
+    "disabled": false,
+    "bbox": {
+      "x": 450.28125,
+      "y": 160,
+      "viewport_x": 450.28125,
+      "viewport_y": 160,
+      "width": 98.28125,
+      "height": 77
+    },
+    "edge_anchored": null,
+    "near_edge": null,
+    "in_viewport": true
+  },
+  {
+    "selector": "html > body > main > nav > a:nth-of-type(3)",
+    "tag": "a",
+    "role": "link",
+    "name": "DDocs",
+    "href": "#",
+    "type": null,
+    "disabled": false,
+    "bbox": {
+      "x": 560.5625,
+      "y": 160,
+      "viewport_x": 560.5625,
+      "viewport_y": 160,
+      "width": 98.28125,
+      "height": 77
+    },
+    "edge_anchored": null,
+    "near_edge": null,
+    "in_viewport": true
+  },
+  {
+    "selector": "html > body > main > nav > a:nth-of-type(4)",
+    "tag": "a",
+    "role": "link",
+    "name": "PPhotos",
+    "href": "#",
+    "type": null,
+    "disabled": false,
+    "bbox": {
+      "x": 670.84375,
+      "y": 160,
+      "viewport_x": 670.84375,
+      "viewport_y": 160,
+      "width": 98.296875,
+      "height": 77
+    },
+    "edge_anchored": null,
+    "near_edge": null,
+    "in_viewport": true
+  },
+  {
+    "selector": "html > body > main > nav > a:nth-of-type(5)",
+    "tag": "a",
+    "role": "link",
+    "name": "NNews",
+    "href": "#",
+    "type": null,
+    "disabled": false,
+    "bbox": {
+      "x": 781.140625,
+      "y": 160,
+      "viewport_x": 781.140625,
+      "viewport_y": 160,
+      "width": 98.28125,
+      "height": 77
+    },
+    "edge_anchored": null,
+    "near_edge": null,
+    "in_viewport": true
+  },
+  {
+    "selector": "html > body > main > nav > a:nth-of-type(6)",
+    "tag": "a",
+    "role": "link",
+    "name": "WWeather",
+    "href": "#",
+    "type": null,
+    "disabled": false,
+    "bbox": {
+      "x": 891.421875,
+      "y": 160,
+      "viewport_x": 891.421875,
+      "viewport_y": 160,
+      "width": 98.28125,
+      "height": 77
+    },
+    "edge_anchored": null,
+    "near_edge": null,
+    "in_viewport": true
+  },
+  {
+    "selector": "html > body > main > nav > a:nth-of-type(7)",
+    "tag": "a",
+    "role": "link",
+    "name": "+Add",
+    "href": "#",
+    "type": null,
+    "disabled": false,
+    "bbox": {
+      "x": 1001.703125,
+      "y": 160,
+      "viewport_x": 1001.703125,
+      "viewport_y": 160,
+      "width": 98.28125,
+      "height": 77
+    },
+    "edge_anchored": null,
+    "near_edge": null,
+    "in_viewport": true
+  },
+  {
+    "selector": "html > body > main > div:nth-of-type(2) > button",
+    "tag": "button",
+    "role": "button",
+    "name": "See more",
+    "href": null,
+    "type": "button",
+    "disabled": false,
+    "bbox": {
+      "x": 1228.625,
+      "y": 721,
+      "viewport_x": 1228.625,
+      "viewport_y": 721,
+      "width": 81.375,
+      "height": 20
+    },
+    "edge_anchored": null,
+    "near_edge": null,
+    "in_viewport": true
+  },
+  {
+    "selector": "html > body > main > div:nth-of-type(3) > button",
+    "tag": "button",
+    "role": "button",
+    "name": "Hide",
+    "href": null,
+    "type": "button",
+    "disabled": false,
+    "bbox": {
+      "x": 1265.09375,
+      "y": 1345,
+      "viewport_x": 1265.09375,
+      "viewport_y": 1345,
+      "width": 44.90625,
+      "height": 20
+    },
+    "edge_anchored": null,
+    "near_edge": null,
+    "in_viewport": false
+  },
+  {
+    "selector": "html > body > button",
+    "tag": "button",
+    "role": "button",
+    "name": "Feedback",
+    "href": null,
+    "type": "button",
+    "disabled": false,
+    "bbox": {
+      "x": 1325.734375,
+      "y": 846,
+      "viewport_x": 1325.734375,
+      "viewport_y": 846,
+      "width": 96.265625,
+      "height": 36
+    },
+    "edge_anchored": null,
+    "near_edge": null,
+    "in_viewport": true
+  }
+]

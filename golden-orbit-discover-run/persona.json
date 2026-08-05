@@ -1,0 +1,145 @@
+{
+  "headline": "Concept-fit for Avery is **Partially delivers**: the page supports browsing and opening recommended stories, but the selected task path (\u201csearch for a topic and open a recommended story\u201d) is blocked by missing topic-follow/feed-response controls and recommendation transparency cues that Avery explicitly expects.",
+  "nativeReportMarkdown": "# UX Evaluation \u2014 Orbit Discover / Discover\nMode: A \u2014 UX Evaluation\nPersona document: `synthetic_discover_persona_document.json` (Synthetic fixture, tier_shape=1 equivalent)\nConcept Brief: Not provided \u2014 concept-fit synthesis falls back to persona Primary Goals\nDate: 2026-08-04\nPersonas applied: Avery, the Curious Browser (Primary)\nCandidates evaluated: Single\nOutput reliability: 9 grounded / 2 inference-applied / 1 double inference / 3 behavior-unknown\n\n---\n\n## Headline\nFor **Avery, the Curious Browser**, this design **partially delivers** the Discover-page value: it enables scanning and opening recommended stories quickly, but it does not expose key controls for topic following and recommendation explainability. The highest-priority gap is structural for the selected path because the UI shows no visible way to follow a topic and see feed response. Next step: add explicit \u201cfollow topic / less like this / why this is recommended\u201d controls directly in story surfaces and search-result handoff.\n\n---\n\n## Concept-fit verdict\n\n| Persona (designation) | Verdict | Driving signal |\n|----------------------|---------|----------------|\n| Avery, the Curious Browser (Primary) | Partially delivers | Pass 0 has 1 Missing core task (topic follow/feed response) and 2 BEHAVIOR UNKNOWN dependencies despite strong support for scanning/opening stories |\n\n---\n\n## Recommendations\n\n[R1] Add explicit topic-control affordances on story cards and hero (`Follow topic`, `Less like this`, `More from this source`).  \nThis closes the Pass 0 missing function for Avery\u2019s scenario \u201cFollow an interesting topic and see the feed respond\u201d and directly addresses SYNTHETIC frustration \u201cExpected variety \u2192 got repeated versions of the same story.\u201d **[GROUNDED: confirmed \u2014 synthetic persona scenarios/frustrations; not valid product research]**\n\n[R2] Add visible recommendation-reason labels (e.g., \u201cBecause you read X\u201d, \u201cTrending in Seattle\u201d, \u201cFrom followed source\u201d).  \nAvery\u2019s trust driver is transparent recommendation reasons; current cards/hero show source/time only, which is insufficient for explainability expectation. **[GROUNDED: confirmed \u2014 synthetic engagement drivers + representative quote; not valid product research]**\n\n[R3] Make content format and ad status unmistakable with badges/chips (`Article`, `Video`, `Sponsored`) and stronger visual differentiation.  \nReduces scan errors and expectation breaks where promotional or different-format items resemble editorial recommendations. **[GROUNDED: confirmed \u2014 synthetic frustrations/barriers; not valid product research]**\n\n---\n\n### Show full details \u25be\n\n#### Gate 0 quality check (applied from provided artifacts)\n- **Reliability:** Synthetic fixture mimicking Tier 1 structure; all persona claims are synthetic and **not valid product research**.\n- **Sections check (Avery):** Core Scenario Seeds present \u00b7 Product Engagement Profile present \u00b7 Workflow Context present \u00b7 Domain Vocabulary present.\n- **Freshness:** Updated 2026-08-04 (same day as evaluation).\n- **Concept Brief:** Not provided; fallback to Avery Primary Goals.\n\n#### Scenario coverage (Pass 0)\n\n| Scenario | Core task | Status | Evidence |\n|---|---|---|---|\n| Scan page and open worthwhile recommended story | Scan featured + trending + grid for candidates | Present | Hero, Trending now module, and article grid are above fold and visually prominent |\n| Scan page and open worthwhile recommended story | Open recommended story | Present | Story cards and hero are card-like tappable/clickable surfaces (`cursor:pointer` on `.story`) |\n| Search for a topic and open a recommended story (selected path) | Enter topic search from new-tab | Present | Top search field is primary, centered entry point |\n| Search for a topic and open a recommended story (selected path) | Open recommended story related to searched topic | BEHAVIOR UNKNOWN | No observable post-search state in artifact; unknown whether feed re-ranks to topic |\n| Follow an interesting topic and see the feed respond | Follow topic / tune recommendations | Missing | No visible \u201cFollow topic\u201d, \u201cLess like this\u201d, or source/topic preference control on hero/cards/trending |\n| Reduce repetitive or irrelevant recommendations | De-prioritize repeated content | Missing/BEHAVIOR UNKNOWN | No visible inline suppression control; settings icon may contain this but not discoverable from main flow |\n\n**Coverage verdict:** Partial \u2014 core browse/open is present, but selected task path has one structural capability gap and dependency on unobserved behavior.\n\n#### Pass 1 \u2014 Mental model findings\n1. **[High] Missing \u201cFor you/followed topics/less like this\u201d vocabulary anchors in content surfaces.**  \nUI labels emphasize generic \u201cTrending articles\u201d and source/time; Avery\u2019s SYNTHETIC vocabulary expects explicit personalization and control terms. This increases scan uncertainty about what is personalized vs global. **[GROUNDED: confirmed \u2014 synthetic domain vocabulary; not valid product research]**\n\n2. **[Medium] Search and discovery relationship is implicit, not explicit.**  \nAvery\u2019s workflow is browse \u2192 question forms \u2192 search; UI does not signal that search will update recommendations or create a topic trail. **[GROUNDED: confirmed \u2014 synthetic workflow context; not valid product research]**\n\n#### Pass 2 \u2014 Expectation findings\n3. **[High][BEHAVIOR UNKNOWN] Topic search outcome may violate expectation of exploration paths.**  \nValid if search exits to a generic results page without feeding back into Discover recommendations; does not apply if search intentionally re-ranks in-page recommendations by topic. **[BEHAVIOR UNKNOWN]**\n\n4. **[High] Recommendation explainability expectation is unmet at point of decision.**  \nAvery expects understandable personalization; cards provide source/time but no reason metadata, weakening trust when choosing what to open. **[GROUNDED: confirmed \u2014 synthetic frustration + quote; not valid product research]**\n\n#### Pass 3 \u2014 Friction findings\n5. **[Critical][STRUCTURAL GAP] No direct repetition-control action in recommendation units.**  \nWithout visible \u201cless like this/hide topic\u201d controls, Avery cannot actively reduce repetitive recommendations in-flow. **[GROUNDED: confirmed \u2014 synthetic goals/barriers; not valid product research]**\n\n6. **[Medium] Sponsored card visual parity with editorial cards risks misclick/friction.**  \n\u201cSponsored\u201d appears as text metadata only on one card; stronger distinction is needed for clear intent-based browsing. **[GROUNDED: confirmed \u2014 synthetic frustration pattern re: promotional resemblance (adjacent persona signal), applied to Avery context; not valid product research]**\n\n7. **[Medium][BEHAVIOR UNKNOWN] Ambiguous click target granularity on story cards.**  \nValid if only parts of card are interactive or interactions are inconsistent; does not apply if entire card is uniformly clickable with clear hover/focus states. **[BEHAVIOR UNKNOWN]**\n\n8. **[Low][DOUBLE INFERENCE] Hero visual treatment may over-prioritize one story and reduce perceived variety.**  \nThis is a hypothesis on top of inferred attention behavior; verify with scroll/open telemetry before actioning. **[DOUBLE INFERENCE]**\n\n#### Concept-fit synthesis (Avery)\n- **Fallback intent source:** Avery Primary Goals (no Concept Brief supplied).\n- **Goal 1 (find worthwhile stories without topic first):** Supported (Present coverage; strong browse surfaces).\n- **Goal 2 (understand why recommended):** Not supported (no visible recommendation-reason cues).\n- **Goal 3 (explore varied sources, avoid repetitive coverage):** Partially supported (multiple sources visible, but no in-flow controls to tune repetition).\n- **Overall verdict:** **Partially delivers**.\n\n#### BEHAVIOR UNKNOWN items\n\n| Element | Finding if behavior is X | Finding if behavior is Y | Priority if confirmed |\n|---|---|---|---|\n| Search submission | If it leaves Discover and does not influence feed, selected task path breaks | If it re-ranks/bridges back to recommendations, issue reduced | High |\n| Story card interaction model | If click targets are partial/inconsistent, scan-to-open friction increases | If full-card consistent click behavior exists, issue removed | Medium |\n| Settings (gear) scope | If tuning controls are hidden only in deep settings, discoverability remains poor | If one-click recommendation controls exist and are prominent, structural gap softens | High |\n\n#### Open questions\n\n| Question | Current basis | Suggested follow-up | Priority |\n|---|---|---|---|\n| Does topic search feed back into Discover recommendations? | BEHAVIOR UNKNOWN | Instrument search\u2192open path and test with prototype behavior | High |\n| Which recommendation-reason microcopy improves trust without clutter? | GROUNDED need, UI variant unknown | A/B test reason chips on hero/cards | Medium |\n| Do users use inline \u201cless like this\u201d more than settings-level controls? | INFERENCE-APPLIED | Add inline control experiment + repeat-content suppression telemetry | High |\n",
+  "coverageNotes": [
+    "Evaluated as Mode A UX walkthrough for a single candidate using provided HTML, screenshot, and synthetic persona JSON only.",
+    "Persona evidence references are explicitly marked SYNTHETIC and are not valid product research, per contract.",
+    "Applied Persona Apply Mode A with function coverage, mental model, expectation, friction, and concept-fit synthesis focused on selected task path: search for a topic and open a recommended story.",
+    "No Concept Brief was provided; concept-fit synthesis used Avery\u2019s Primary Goals fallback.",
+    "Behavior-dependent conclusions were separated as BEHAVIOR UNKNOWN contingencies rather than treated as confirmed defects."
+  ],
+  "findings": [
+    {
+      "id": "persona-001",
+      "title": "Add inline topic-follow and suppression controls to recommendation units",
+      "element": "Hero story and each card in Trending articles / Trending now",
+      "severity": "Critical",
+      "summary": "The selected task path is structurally incomplete because Avery cannot follow a topic or reduce repetition directly from recommended content.",
+      "evidence": "SYNTHETIC persona scenarios/goals require 'Follow an interesting topic and see the feed respond' and 'Reduce repetitive recommendations'; UI shows no 'Follow topic', 'Less like this', or equivalent controls on visible recommendation surfaces. [GROUNDED: confirmed \u2014 synthetic persona; not valid product research]",
+      "recommendation": "Add visible per-item controls: Follow topic, Less like this, More from source; show immediate feed update feedback.",
+      "personaImpact": "SYNTHETIC: Blocks Avery\u2019s active discovery tuning loop, causing passive browsing and lower trust.",
+      "conceptImpact": "Concept-fit shifts from Partially delivers toward Delivers by restoring core discovery control."
+    },
+    {
+      "id": "persona-002",
+      "title": "Expose recommendation reasons at decision points",
+      "element": "Hero metadata and story card metadata rows",
+      "severity": "High",
+      "summary": "Recommendation transparency is missing where users decide what to open.",
+      "evidence": "SYNTHETIC Avery driver: 'transparent recommendation reasons' and quote 'Show me why an article is recommended'; current metadata includes source/time only. [GROUNDED: confirmed \u2014 synthetic persona; not valid product research]",
+      "recommendation": "Add concise reason chips (e.g., Because you read\u2026, Trending near you, From followed source) on hero and cards.",
+      "personaImpact": "SYNTHETIC: Increases confidence and click quality for curiosity-driven opens.",
+      "conceptImpact": "Directly supports the Discover trust/value proposition."
+    },
+    {
+      "id": "persona-003",
+      "title": "Create explicit search-to-discovery handoff state",
+      "element": "Search bar submission and post-search feed state",
+      "severity": "High",
+      "summary": "It is unclear whether topic search leads to recommended stories tied to that topic.",
+      "evidence": "Selected path requires 'search for a topic and open a recommended story'; artifact lacks observable post-search behavior. Valid issue if search exits without in-page topic feed. [BEHAVIOR UNKNOWN]",
+      "recommendation": "After search, provide a scoped Discover state (topic header, matched recommendations, clear back-to-general-feed control).",
+      "personaImpact": "SYNTHETIC: Preserves Avery\u2019s browse\u2192search\u2192browse mental loop.",
+      "conceptImpact": "Prevents path break between utility search and discovery value."
+    },
+    {
+      "id": "persona-004",
+      "title": "Add personalization vocabulary anchors to section labeling",
+      "element": "Section headers near recommendation modules",
+      "severity": "High",
+      "summary": "Current labeling emphasizes generic trending content and omits Avery-expected personalization/control language.",
+      "evidence": "SYNTHETIC Avery domain vocabulary includes 'For you', 'followed topics', 'sources', 'less like this'; visible headers are 'Trending now' and 'Trending articles'. [GROUNDED: confirmed \u2014 synthetic persona; not valid product research]",
+      "recommendation": "Introduce explicit IA labels such as 'For you', 'From followed topics', and quick 'Tune feed' entry points.",
+      "personaImpact": "SYNTHETIC: Improves first-pass comprehension of what is personalized versus global.",
+      "conceptImpact": "Strengthens mental-model alignment for discovery navigation."
+    },
+    {
+      "id": "persona-005",
+      "title": "Differentiate sponsored content with stronger visual treatment",
+      "element": "Sponsored card in Trending articles grid",
+      "severity": "Medium",
+      "summary": "Sponsored and editorial cards are visually too similar, increasing accidental opens and trust friction.",
+      "evidence": "Sponsored card uses same card structure/art treatment with only small metadata text difference. SYNTHETIC frustration pattern flags confusion when promo resembles recommendation. [GROUNDED: confirmed synthetic signal applied; not valid product research]",
+      "recommendation": "Use prominent sponsored badge, distinct background/border, and optional ad icon at top-left of card.",
+      "personaImpact": "SYNTHETIC: Reduces mismatch between intent (discover stories) and click outcomes.",
+      "conceptImpact": "Protects recommendation trust quality."
+    },
+    {
+      "id": "persona-006",
+      "title": "Standardize full-card click affordance and feedback",
+      "element": "All recommendation cards and hero story surface",
+      "severity": "Medium",
+      "summary": "Clickable intent may be ambiguous without explicit affordance/focus state consistency.",
+      "evidence": "Visual card design implies clickability; actual interactive area and keyboard/focus behavior not observable from screenshot alone. [BEHAVIOR UNKNOWN]",
+      "recommendation": "Ensure full-card interactive hit area, visible hover/focus states, and consistent open behavior.",
+      "personaImpact": "SYNTHETIC: Speeds scan-to-open actions for exploratory browsing.",
+      "conceptImpact": "Improves execution reliability of core open-story behavior."
+    },
+    {
+      "id": "persona-007",
+      "title": "Provide immediate \u2018feed updated\u2019 confirmation after preference actions",
+      "element": "Future state near recommendation list headers/cards",
+      "severity": "Medium",
+      "summary": "Even after adding controls, users need visible confirmation that feed tuning took effect.",
+      "evidence": "SYNTHETIC behavioral pattern expects visible and timely feed changes after topic/source controls. [GROUNDED: confirmed \u2014 synthetic persona; not valid product research]",
+      "recommendation": "Show lightweight toast/inline marker (e.g., 'Showing fewer stories like this') and refresh affected cards.",
+      "personaImpact": "SYNTHETIC: Prevents uncertainty and repeated corrective actions.",
+      "conceptImpact": "Supports perceived responsiveness of personalization."
+    },
+    {
+      "id": "persona-008",
+      "title": "Increase source-diversity signaling in recommendation rail",
+      "element": "Story card metadata line (source labels)",
+      "severity": "Medium",
+      "summary": "Source labels exist, but diversity intent is not surfaced, so repetition risk remains opaque.",
+      "evidence": "Multiple sources are listed, but no explicit diversity cue; SYNTHETIC Avery goal seeks varied sources and non-repetitive coverage. [INFERENCE-APPLIED: MEDIUM]",
+      "recommendation": "Add a diversity cue (e.g., '8 sources in this feed') and optional 'More like this source' control.",
+      "personaImpact": "SYNTHETIC: Helps Avery trust breadth rather than assume echoing topics.",
+      "conceptImpact": "Reinforces discovery breadth promise."
+    },
+    {
+      "id": "persona-009",
+      "title": "Add format badges for article/video distinction",
+      "element": "Story card top metadata area",
+      "severity": "Medium",
+      "summary": "Content type is not explicit, making format expectations harder to manage during fast scanning.",
+      "evidence": "SYNTHETIC frustration notes article/video treatments can be hard to distinguish; current cards show source/time only. [GROUNDED: confirmed \u2014 synthetic persona; not valid product research]",
+      "recommendation": "Add compact type badges (Article, Video, Audio) and keep them consistent across hero/grid.",
+      "personaImpact": "SYNTHETIC: Reduces misaligned opens for users with format preferences.",
+      "conceptImpact": "Improves quality of recommendation selection."
+    },
+    {
+      "id": "persona-010",
+      "title": "Surface \u2018Why this trend\u2019 context in Trending now module",
+      "element": "Trending now side module",
+      "severity": "Low",
+      "summary": "Trending list is scannable but lacks context that links trends to personal relevance.",
+      "evidence": "Module lists titles with ranks only; SYNTHETIC transparency expectation suggests relevance context aids trust. [INFERENCE-APPLIED: LOW]",
+      "recommendation": "Add short rationale per trend (global trend, local trend, from followed source).",
+      "personaImpact": "SYNTHETIC: Encourages exploratory opens from trends with better confidence.",
+      "conceptImpact": "Bridges global trend data to personalized discovery intent."
+    },
+    {
+      "id": "persona-011",
+      "title": "De-emphasize hero dominance when variety is primary",
+      "element": "Top hero card visual weight relative to grid",
+      "severity": "Low",
+      "summary": "A highly dominant hero may bias exploration toward one narrative and weaken perceived variety.",
+      "evidence": "Hero occupies largest visual area; SYNTHETIC variety goal suggests risk, but direct effect is unvalidated. [DOUBLE INFERENCE]",
+      "recommendation": "Test slightly reduced hero prominence or add adjacent 'More like this / Different angle' links.",
+      "personaImpact": "SYNTHETIC: Could improve breadth of first-session exploration.",
+      "conceptImpact": "Potentially strengthens variety objective if validated."
+    },
+    {
+      "id": "persona-012",
+      "title": "Expose quick feed-tuning entry near section heading",
+      "element": "\u2018Trending articles\u2019 heading row (currently only See more)",
+      "severity": "Low",
+      "summary": "Current heading action prioritizes expansion over personalization control.",
+      "evidence": "Visible action is 'See more'; no co-located tuning entry despite SYNTHETIC barrier of repetitive feed. [GROUNDED: confirmed synthetic barrier; not valid product research]",
+      "recommendation": "Add secondary action such as 'Tune feed' next to 'See more' for rapid adjustment.",
+      "personaImpact": "SYNTHETIC: Lowers effort to correct relevance without deep settings.",
+      "conceptImpact": "Supports iterative discovery behavior in-session."
+    }
+  ]
+}

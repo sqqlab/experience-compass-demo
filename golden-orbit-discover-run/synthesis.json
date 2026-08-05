@@ -1,0 +1,131 @@
+{
+  "headline": "Orbit Discover has strong layout foundations, but key interaction and readability defects currently outweigh them. The most urgent issues cluster around search-to-story completion, non-semantic/placeholder interaction patterns, and absent focus/feedback affordances, with additional drag from undersized or low-contrast secondary text. No persona or concept context was supplied for ranking, so priorities are based on normalized severity and cross-evaluator overlap only.",
+  "coverageNotes": [
+    "Synthesis includes taste, usability, a11y, and persona outputs; persona evidence is synthetic and explicitly labeled as such.",
+    "No Concept Brief was provided; concept-impact tags are preserved only where evaluators supplied them.",
+    "Several findings are constrained by static/screenshot or partial-interactives fidelity (notably keyboard traversal, post-search behavior, and some contrast estimates).",
+    "Taste noted audit artifacts on hero gradient contrast resolution; structural CSS fallback risk is retained while absolute visual-failure interpretation is tempered."
+  ],
+  "findings": [
+    {
+      "id": "R1",
+      "title": "Unblock search-to-recommendation completion with explicit submit, semantic search form, and result handoff",
+      "element": "Top search module and immediate post-search recommendation state",
+      "severity": "Critical",
+      "evaluators": [
+        "usability",
+        "a11y",
+        "persona"
+      ],
+      "summary": "The primary journey is blocked/ambiguous because users can type a query but submission and recommendation handoff are not reliably represented as a coherent, operable flow.",
+      "evidence": "Usability reports no explicit search submit target in captured interactives and non-computable end-to-end path; a11y flags non-semantic search grouping with placeholder-reliant labeling; persona flags BEHAVIOR UNKNOWN on whether search returns users to recommendation-opening flow (synthetic evidence).",
+      "recommendation": "Implement a semantic `<form role='search'>` with explicit input label, visible Search CTA, Enter submission, and clear post-submit state (e.g., 'Results for\u2026' with actionable recommendation links).",
+      "personaImpact": "SYNTHETIC: Reported as blocking Avery\u2019s browse\u2192search\u2192open loop until search-response behavior is explicit.",
+      "conceptImpact": "Blocks active discovery-via-search intent in evaluator reports."
+    },
+    {
+      "id": "R2",
+      "title": "Make recommendation cards truly interactive and keyboard-reachable",
+      "element": "Hero and story/recommendation cards",
+      "severity": "Critical",
+      "evaluators": [
+        "a11y",
+        "usability",
+        "taste"
+      ],
+      "summary": "Cards appear clickable but interaction semantics and affordances are under-specified, creating operability and confidence gaps for opening stories.",
+      "evidence": "A11y flags `<article>` cards styled with `cursor:pointer` without native link/button semantics; usability finds recommendation-open targets underrepresented in interactives; taste notes no hover/focus states across cards and related controls.",
+      "recommendation": "Wrap each recommendation card in semantic `<a>` (or full-card button target), ensure full hit-area activation, and add consistent hover/focus-visible states.",
+      "personaImpact": "SYNTHETIC: Persona output also calls for full-card, consistent open behavior to reduce scan-to-open friction.",
+      "conceptImpact": "Directly improves conversion from discovery surfaces to story opens."
+    },
+    {
+      "id": "R3",
+      "title": "Establish a consistent, visible focus system across all controls",
+      "element": "Global interactive controls (shortcuts, icon buttons, section actions, cards, search)",
+      "severity": "Critical",
+      "evaluators": [
+        "a11y",
+        "taste"
+      ],
+      "summary": "Missing explicit focus-visible design creates inconsistent keyboard affordance and weak interaction clarity.",
+      "evidence": "A11y reports no explicit `:focus`/`:focus-visible` rules and requires a consistent visible indicator; taste independently reports absent hover/focus states and static-feeling interactions.",
+      "recommendation": "Define a shared focus-visible tokenized style (clear 2px+ high-contrast outline/halo with offset) and apply it to every interactive component, alongside coherent hover/active states.",
+      "personaImpact": null,
+      "conceptImpact": "Supports operable, low-friction exploration."
+    },
+    {
+      "id": "R4",
+      "title": "Fix shortcut row semantics by replacing placeholder links with real destinations/actions",
+      "element": "Shortcut row under search (Mail/Calendar/Docs/Photos/News/Weather/Add)",
+      "severity": "High",
+      "evaluators": [
+        "a11y",
+        "usability"
+      ],
+      "summary": "Shortcut controls use placeholder/ambiguous patterns that weaken predictable navigation behavior and recognition.",
+      "evidence": "A11y flags repeated `href=\"#\"` as structural fail-pattern for meaningful navigation; usability reports nonstandard prefixed labels increasing parsing overhead.",
+      "recommendation": "Use real destination URLs for true navigation, convert non-navigation items to buttons, and normalize labels to plain-language names.",
+      "personaImpact": null,
+      "conceptImpact": "Reduces friction in quick-launch behavior from the discovery start page."
+    },
+    {
+      "id": "R5",
+      "title": "Improve small-text readability: raise minimum sizes, line-height, and metadata contrast",
+      "element": "Shortcut/chip labels, metadata/bylines, and global body text rhythm",
+      "severity": "High",
+      "evaluators": [
+        "taste",
+        "a11y",
+        "usability"
+      ],
+      "summary": "Current small-text system is too fragile: undersized labels, tight leading, and borderline/failing metadata contrast increase scanning effort.",
+      "evidence": "Taste reports 11px shortcut labels (critical floor breach), 12px chips, and default 1.2 line-height; a11y measures metadata at ~4.38:1 on white (below 4.5:1 at normal text size); usability flags 20px-high feed actions as undersized targets in nearby scan/action zones.",
+      "recommendation": "Set practical minimum text sizes (13\u201314px for utility labels), increase base line-height (~1.5 body; tighter only where justified), and darken metadata color or increase size/weight to meet AA.",
+      "personaImpact": null,
+      "conceptImpact": "Supports faster, lower-effort story triage."
+    },
+    {
+      "id": "R6",
+      "title": "Replace placeholder imagery with semantically relevant editorial assets",
+      "element": "Hero art and story/creator card imagery surfaces",
+      "severity": "Critical",
+      "evaluators": [
+        "taste"
+      ],
+      "summary": "Discover content is visually underpowered because recommendation surfaces rely on decorative placeholders instead of meaningful imagery.",
+      "evidence": "Taste reports all major cards using flat fills and decorative pseudo-elements, with Asset Quality 28/100 and Semantic Relevance 30/100 tied to absent real content imagery.",
+      "recommendation": "Introduce real editorial photography or topic-relevant branded illustrations with consistent aspect ratios and object-fit handling; remove decorative placeholder ovals.",
+      "personaImpact": "SYNTHETIC: Persona evidence also links clearer content signaling to better trust and selection quality.",
+      "conceptImpact": "Improves first-glance content appeal and selection confidence."
+    },
+    {
+      "id": "R7",
+      "title": "Add in-flow recommendation controls and reason labels",
+      "element": "Hero and recommendation card metadata/action regions",
+      "severity": "High",
+      "evaluators": [
+        "persona"
+      ],
+      "summary": "Users lack visible controls to tune recommendations and clear rationale for why items are shown.",
+      "evidence": "Persona evaluator reports missing controls like 'Follow topic'/'Less like this' and absent recommendation-reason cues; evidence is explicitly synthetic and marked not valid product research.",
+      "recommendation": "Add lightweight in-card tuning actions plus concise 'why recommended' chips (e.g., followed topic/trending/source-based), with immediate feed-update confirmation.",
+      "personaImpact": "SYNTHETIC: Marked as high impact for Avery\u2019s trust and active discovery-tuning loop.",
+      "conceptImpact": "Would strengthen perceived personalization and repeat-use confidence."
+    },
+    {
+      "id": "R8",
+      "title": "Resolve hero contrast architecture with structural fallback color",
+      "element": "Hero container background styling",
+      "severity": "Medium",
+      "evaluators": [
+        "taste"
+      ],
+      "summary": "Programmatic contrast tooling can misresolve hero text background due to gradient-only CSS architecture, creating reliability risk even if rendered text appears legible.",
+      "evidence": "Taste flags 1.09:1 audit result as largely a gradient-resolution artifact, but confirms missing structural `background-color` fallback on hero is a real CSS robustness defect.",
+      "recommendation": "Add a solid dark `background-color` fallback matching the gradient\u2019s darkest stop under gradient layers so automated and fallback rendering paths remain valid.",
+      "personaImpact": null,
+      "conceptImpact": null
+    }
+  ]
+}

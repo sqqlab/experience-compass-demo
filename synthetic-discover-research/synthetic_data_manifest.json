@@ -1,0 +1,25 @@
+{
+  "warning": "SYNTHETIC DEMO DATA — NOT REAL USER RESEARCH — DO NOT USE FOR PRODUCT DECISIONS",
+  "product": "Orbit Discover / Discover",
+  "random_seed": 20260804,
+  "files": {
+    "synthetic_discover_telemetry.xlsx": {
+      "users": 300,
+      "sheets": ["README", "User Features", "Event Log"]
+    },
+    "synthetic_discover_survey.xlsx": {
+      "respondents": 150,
+      "sheets": ["README", "Responses", "Question Guide"]
+    },
+    "synthetic_discover_interviews.txt": {
+      "sessions": 12
+    }
+  },
+  "synthetic_control_segments": [
+    "task_first",
+    "curious_browser",
+    "utility_minimalist"
+  ],
+  "intended_use": "Exercise Design Companion sample-mode Persona Builder and evaluator workflows only.",
+  "prohibited_use": "Do not treat as empirical evidence or use for product decisions."
+}

@@ -1,0 +1,22 @@
+{
+  "method": "KMeans fallback",
+  "reason": "scikit-learn-extra 0.3.0 binary is incompatible with NumPy 2.0.2",
+  "feature_preparation": "log1p count columns then StandardScaler over all features",
+  "k_candidates": {
+    "2": {
+      "silhouette": 0.3402,
+      "inertia": 2463.12
+    },
+    "3": {
+      "silhouette": 0.349,
+      "inertia": 1779.24
+    },
+    "4": {
+      "silhouette": 0.2679,
+      "inertia": 1630.52
+    }
+  },
+  "selected_k": 3,
+  "synthetic_control_adjusted_rand_index": 1.0,
+  "warning": "Synthetic demo data only; control label used only after clustering for validation."
+}

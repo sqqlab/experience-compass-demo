@@ -1,0 +1,222 @@
+SYNTHETIC DEMO DATA — NOT REAL USER RESEARCH — DO NOT USE FOR PRODUCT DECISIONS
+
+Product: Orbit Discover / Discover
+Method: Fictional semi-structured interviews
+Sessions: 12
+Created for: Design Companion pipeline demonstration
+
+============================================================
+INTERVIEW ORB-I01 — "TASK-FIRST SEEKER"
+============================================================
+Moderator: When you open a new tab, what are you usually trying to do?
+Participant: I already know where I am going. I either type a query, open Office, or jump back into a work site. I expect the page to help me move immediately, not ask me to browse first.
+
+Moderator: What do you notice first on this page?
+Participant: The search bar, which is good, but then my attention gets pulled into the large story card. I expected my shortcuts to remain the obvious second step.
+
+Moderator: How do recommendations fit your workflow?
+Participant: They are occasional. If I have a spare minute I might click, but I do not want the feed to compete with the task I opened the tab for.
+
+Moderator: What language would you use for this?
+Participant: Search, shortcuts, recent sites, and recommendations. "Discover" sounds like browsing; it is not the job I come here for.
+
+Moderator: What would make you trust the page?
+Participant: Keep my task tools stable and let me collapse the feed. Expected a fast launchpad; got a page that sometimes feels like a news destination.
+
+============================================================
+INTERVIEW ORB-I02 — "TASK-FIRST SEEKER"
+============================================================
+Moderator: Walk me through your last new-tab session.
+Participant: I opened a tab to search for a customer issue. I clicked the search field, typed the product name, and wanted results right away.
+
+Moderator: Did anything slow you down?
+Participant: The page is visually busy. The shortcuts are useful, but the greeting, chips, and feature story all look important at the same time.
+
+Moderator: What controls matter?
+Participant: I would pin the search and six shortcuts, then minimize everything else. I use larger text sometimes, so I appreciate that control.
+
+Moderator: What do you expect after submitting search?
+Participant: Search results with my query preserved. If I get a generic destination or lose the query, I assume the page did not understand me.
+
+Moderator: Describe the ideal default.
+Participant: Search first, shortcuts second, recommendations below the fold.
+
+============================================================
+INTERVIEW ORB-I03 — "TASK-FIRST SEEKER"
+============================================================
+Moderator: How do you decide whether to click a recommended story?
+Participant: Only if the headline connects directly to something I am already doing. I do not scan every card.
+
+Moderator: What frustrates you?
+Participant: Repeated stories and sponsored content that looks too similar to normal recommendations.
+
+Moderator: What did you expect from the controls?
+Participant: Settings should let me reorder or hide sections, not just change a few preferences.
+
+Moderator: What is your first-step guess?
+Participant: Click Ask Copilot and type. The wording is recognizable, but I would also understand Search.
+
+Moderator: What outcome matters?
+Participant: Reach the right destination in one action and feel like the page stayed out of my way.
+
+============================================================
+INTERVIEW ORB-I04 — "TASK-FIRST SEEKER"
+============================================================
+Moderator: When is the page useful beyond search?
+Participant: The weather and market chip are quick checks. I might click a sports score if a game is live.
+
+Moderator: What is not useful?
+Participant: Video shorts. I turn them off because motion and large thumbnails interrupt scanning.
+
+Moderator: How often do you customize?
+Participant: Once, then I expect the choice to stick. If modules come back after an update, I lose confidence.
+
+Moderator: What would you call the feed?
+Participant: Recommended stories. "Trending" should mean broadly popular, not personalized.
+
+Moderator: Summarize the expectation gap.
+Participant: Expected a stable utility page; got a content feed with utilities attached.
+
+============================================================
+INTERVIEW ORB-I05 — "CURIOUS BROWSER"
+============================================================
+Moderator: Why do you open the new-tab page?
+Participant: Half the time I do not have a specific destination. I check what is happening, then follow something interesting.
+
+Moderator: What works here?
+Participant: The mix. I can see news, sports, finance, and creator videos without choosing a section first.
+
+Moderator: What is missing?
+Participant: Why each story is here. I want a short reason like "because you follow climate" or "popular near you."
+
+Moderator: What frustrates you?
+Participant: Several cards can be versions of the same story. I expected variety; got repetition.
+
+Moderator: What would improve trust?
+Participant: Source controls, a visible reason for recommendations, and a quick "less like this."
+
+============================================================
+INTERVIEW ORB-I06 — "CURIOUS BROWSER"
+============================================================
+Moderator: Walk through how you browse.
+Participant: I scan the hero headline, then trending news, then the article grid. I open two or three stories in new tabs.
+
+Moderator: How do you use search?
+Participant: Search is a fallback. If the feed gives me an idea, then I search for more.
+
+Moderator: How do you judge relevance?
+Participant: Topic variety and freshness. A perfect match is less important than not seeing stale or repetitive cards.
+
+Moderator: What does "Discover" mean to you?
+Participant: Show me something useful I would not have typed myself.
+
+Moderator: What outcome matters?
+Participant: Leave with one or two worthwhile things to read, not just spend time scrolling.
+
+============================================================
+INTERVIEW ORB-I07 — "CURIOUS BROWSER"
+============================================================
+Moderator: What do you notice about the layout?
+Participant: The responsive grid is easy to skim, but some modules have very different card styles. I sometimes cannot tell what is clickable.
+
+Moderator: What do you expect from a card?
+Participant: Clicking anywhere on it should open the story. The source, age, and topic should remain visible.
+
+Moderator: How do creator videos fit?
+Participant: I like them, but I want them separated from articles so I know the format before opening.
+
+Moderator: What controls would you use?
+Participant: Follow topic, hide source, and see fewer stories like this.
+
+Moderator: What is the biggest risk?
+Participant: Personalization becomes a bubble. I want exploration, not only reinforcement.
+
+============================================================
+INTERVIEW ORB-I08 — "CURIOUS BROWSER"
+============================================================
+Moderator: Tell me about the information chips.
+Participant: Sports and weather are useful context. The finance chip is useful only if I chose the ticker.
+
+Moderator: What did you expect from personalization?
+Participant: My followed topics should affect the feed quickly. If I follow something and nothing changes, the control feels fake.
+
+Moderator: How much content is right?
+Participant: Enough for a few scrolls, but the page should end. Infinite content makes me feel I did not finish.
+
+Moderator: What words feel natural?
+Participant: For you, trending, followed topics, sources, and hide.
+
+Moderator: Ideal improvement?
+Participant: Add clear recommendation reasons and reduce duplicate coverage.
+
+============================================================
+INTERVIEW ORB-I09 — "UTILITY MINIMALIST"
+============================================================
+Moderator: What do you need from a new-tab page?
+Participant: A clean place to open my common apps, check weather, and start typing.
+
+Moderator: How does this page feel?
+Participant: Dense. The feed starts before I have decided to browse.
+
+Moderator: What do you hide?
+Participant: Shorts, trending articles, and sometimes sports. I keep shortcuts and weather.
+
+Moderator: What do you expect from settings?
+Participant: A simple module list with on, off, and reorder. Expected direct control; got scattered controls.
+
+Moderator: What outcome matters?
+Participant: Open the page and immediately see the same small set of utilities.
+
+============================================================
+INTERVIEW ORB-I10 — "UTILITY MINIMALIST"
+============================================================
+Moderator: Do you use recommendations?
+Participant: Rarely. If I want news, I open a news site. On a new tab I want low distraction.
+
+Moderator: Which accessibility controls matter?
+Participant: Larger text and strong contrast. I also want fewer moving parts, not just larger versions of everything.
+
+Moderator: What terminology do you use?
+Participant: Shortcuts, search, weather, settings. I would not describe my task as discovery.
+
+Moderator: What is a recurring frustration?
+Participant: Pages remembering content interests but forgetting layout preferences.
+
+Moderator: What would you change first?
+Participant: Let me choose a minimal mode.
+
+============================================================
+INTERVIEW ORB-I11 — "UTILITY MINIMALIST"
+============================================================
+Moderator: What is your first action?
+Participant: Usually a quick link. I have muscle memory for where Office and LinkedIn sit.
+
+Moderator: What happens if shortcuts move?
+Participant: I slow down and stop trusting the page. Their positions are more important than fresh content.
+
+Moderator: What do you expect from the feed?
+Participant: It should stay collapsed unless I open it. I might browse once a week.
+
+Moderator: What is the main expectation gap?
+Participant: Expected a personal launchpad; got a generalized portal.
+
+Moderator: What would success look like?
+Participant: One glance, one click, no cleanup.
+
+============================================================
+INTERVIEW ORB-I12 — "UTILITY MINIMALIST"
+============================================================
+Moderator: How do you respond to the greeting and chips?
+Participant: The greeting uses space without helping. Weather is useful; the other chips depend on my interests.
+
+Moderator: What worries you about personalization?
+Participant: I do not know what behavior is being used. I would rather choose modules than have the page infer everything.
+
+Moderator: How should sponsored content appear?
+Participant: Clearly separated and labeled. I do not want it mixed into ordinary cards.
+
+Moderator: What settings would you use?
+Participant: Minimal layout, larger text, hide videos, and fixed shortcuts.
+
+Moderator: Summarize your goal.
+Participant: Preserve a quiet, predictable starting point.

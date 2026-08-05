@@ -1,0 +1,101 @@
+{
+  "headline": "The page is visually clear and content-rich, but the selected task path is currently blocked: search input is present, yet no submit/enter-result interaction target exists in the captured interactives, so \u201csearch for a topic and open a recommended story\u201d cannot be verified end-to-end.",
+  "nativeReportMarkdown": "# Usability Evaluation \u2014 Orbit Discover\n\n**Evaluated**: 2026-08-04  \n**Context**: Consumer discovery start page for people searching, opening shortcuts, and browsing personalized content.  \n**Modes run**: Predictive (partial) + Heuristic  \n**Input modality**: Mouse @ 1440\u00d7900  \n**Task(s)**: Search for a topic and open a recommended story  \n**Scope limits**: User-screenshot cross-check: matched (capture aligns with provided page image). Predictive path is partial because search submission/result-target interactives are not present in provided DOM interactives.\n\n---\n\n## Headline\n\nThe interface supports scanning and browsing well, but the chosen journey is interrupted at the first critical transition: users can type in search but cannot reliably execute search or open a search-driven recommendation from the captured state. The first iteration should add an explicit, large search submit affordance and a result-state handoff.\n\n**Predicted task time**: Partial only (first click + typing measurable); full task not computable \u2014 **catastrophic functional coverage gap** for selected path.  \n**Top issues**: 8 high-priority findings  \u00b7  **Min-size violations**: 4 captured controls  \u00b7  **Severity-3+ heuristic findings**: 2\n\n---\n\n## Top Issues (cross-referenced)\n\n- **Task path break at search execution**  \n  **Where**: Search area (`main > section:nth-of-type(1)`), textbox plus voice/image icons only.  \n  **Cost**: End-to-end KLM for selected task is **not computable**; this is beyond benchmark bands and treated as a completion failure.  \n  **Why it\u2019s broken**: The user goal requires a committed query and result selection; available interactives expose input but no explicit submit or verifiable result transition target.  \n  **Fix**: Add a primary \u201cSearch\u201d button (>=24px high, recommended >=32px), support Enter key submission, and expose result cards/links as interactives in the immediate post-submit state.\n\n- **Critical controls below mouse minimum recommended size (24px)**  \n  **Where**: Voice search 32\u00d732 (ok), Image search 32\u00d732 (ok), but See more 81\u00d720, Hide 44.9\u00d720.  \n  **Cost**: Below-recommended target-height controls increase miss risk even when Fitts MT appears acceptable; threshold violation per size rubric.  \n  **Why it\u2019s broken**: Thin 20px-high controls reduce click confidence in high-scroll content regions.  \n  **Fix**: Raise all action controls to at least 24px height (prefer 32\u201336px for repeated actions).\n\n- **Top-right utility buttons miss edge bonus**  \n  **Where**: \u201cChange text size\u201d and \u201cOpen settings\u201d at y=9.5 with `near_edge:[top]`, not `edge_anchored`.  \n  **Cost**: Missed edge-anchor opportunity; should be in faster **excellent/good** Fitts range with throw-to-edge behavior.  \n  **Why it\u2019s broken**: Small gap from top edge forces aiming instead of edge-stop acquisition.  \n  **Fix**: Anchor hit area flush to top edge (keep visual padding internal) to gain effective infinite-axis width.\n\n- **Search action ambiguity (voice/image compete with typed-query mental model)**  \n  **Where**: Search field trailing icon cluster.  \n  **Cost**: Hick/decision overhead rises from clear 1-path to multi-interpretation path (type+enter vs image vs voice) without explicit \u201cSearch\u201d confirmation.  \n  **Why it\u2019s broken**: Users must infer whether Enter works and whether icon actions are alternatives or required triggers.  \n  **Fix**: Add a labeled submit control and helper text/state (\u201cPress Enter to search\u201d).\n\n- **Weak system-status signaling for search transition**  \n  **Where**: Search component and surrounding feed state.  \n  **Cost**: If submit is attempted, no guaranteed visible loading/status indicator in captured contract; violates feedback timing expectations (<200ms acknowledgment).  \n  **Why it\u2019s broken**: Users cannot distinguish idle, query sent, and no-op states.  \n  **Fix**: Add loading/progress micro-feedback and explicit result-state header (e.g., \u201cResults for \u2026\u201d).\n\n- **Recommended-story clickability is visually strong but structurally under-specified in interactives**  \n  **Where**: Hero story card and trending article cards.  \n  **Cost**: Inability to map recommendation opening path reliably to accessible interactive anchors increases task uncertainty.  \n  **Why it\u2019s broken**: Content appears card-like and actionable, but provided interactive list does not enumerate card links/buttons.  \n  **Fix**: Ensure each recommendation card exposes semantic link/button targets with accessible names.\n\n- **Discoverability friction from shorthand nav labels**  \n  **Where**: Quick shortcuts named \u201cMMail, CCalendar, DDocs, PPhotos, NNews, WWeather\u201d.  \n  **Cost**: Extra recognition time (Hick + H2/H6) versus plain-language labels; especially for first-time users.  \n  **Why it\u2019s broken**: Prefixed letter coding is nonstandard and adds decoding overhead.  \n  **Fix**: Use canonical labels (Mail, Calendar, Docs, etc.) and keep glyphs purely decorative.\n\n- **Feed expansion controls are low-salience for high-value continuation**  \n  **Where**: \u201cSee more\u201d small text button near section boundary.  \n  **Cost**: Secondary path may underperform due to low prominence despite being a key exploration accelerator.  \n  **Why it\u2019s broken**: CTA hierarchy favors static content blocks over continuation controls.  \n  **Fix**: Elevate \u201cSee more\u201d to standard button prominence and size.\n\n---\n\n## Recommendations (prioritized)\n\n1. **Unblock the selected journey**: implement explicit search submission + Enter behavior + result-state interactives (highest leverage; resolves catastrophic path incompleteness).  \n2. **Normalize control sizing**: enforce minimum 24px height for all clickable controls, prefer 32\u201336px for repeated feed actions.  \n3. **Convert near-edge to true edge-anchored utility hits**: flush top utility hitboxes to edge.  \n4. **Expose semantic click targets for recommendation cards**: make every story tile a named link/button in DOM/a11y tree.  \n5. **Reduce recognition overhead**: replace shorthand-prefixed shortcut labels with plain-language names.\n\n---\n\n### Show full scoring details \u25be\n\n#### Predictive mode findings\n\n##### Task path: Search for a topic and open a recommended story\n**Total predicted task time**: **Not fully computable** due to missing verified search-submit/result-open interaction in captured interactives (functional coverage failure).\n\n| Step | Action | Target | Predicted | Fitts band | Notes |\n|------|--------|--------|----------:|-----------|-------|\n| 1 | click | Search textbox (628\u00d738 at x376.6,y93) | ~799 ms | **okay** (600\u2013800 ms) | Center-origin assumption; long initial reach |\n| 2 | type | Query text (assume ~12 chars) | ~3.4 s typing + cognition | KLM expected for short text | Input feasible |\n| 3 | submit search | No explicit submit target resolved | N/A | N/A | Path blocked in provided state |\n| 4 | open recommended story | No search-result interactive resolved | N/A | N/A | Dependent on unresolved step 3 |\n\n**Minimum-size violations/warnings (mouse thresholds)**:\n- `main > div:nth-of-type(2) > button` \u201cSee more\u201d 81.4\u00d720 \u2014 **warning** (<24px recommended, >16px absolute).  \n- `main > div:nth-of-type(3) > button` \u201cHide\u201d 44.9\u00d720 \u2014 **warning** (<24px recommended, >16px absolute).  \n- Top-right utility buttons 36\u00d736 \u2014 pass size threshold.  \n- Voice/Image 32\u00d732 \u2014 pass threshold.\n\n**Missed edge-bonus (`near_edge`)**:\n- Header utility controls marked `near_edge:[top]` instead of `edge_anchored`; recoverable acquisition efficiency.\n\n**Sensitivity**:\nFitts absolute values carry \u00b130% variance; however, the search-submit absence is a structural finding, not a variance-sensitive one.\n\n#### Heuristic mode findings\n\n##### H1 Visibility of system status \u2014 max severity: 3\n- [3] Search flow lacks verifiable submission/status transition in captured state (search region) \u2014 add immediate acknowledgement/loading and explicit results-state label.\n\n##### H2 Match between system and real world \u2014 max severity: 2\n- [2] Shortcut naming uses prefixed shorthand (\u201cMMail\u201d, \u201cCCalendar\u201d) rather than natural labels \u2014 switch to plain-language naming.\n\n##### H3 User control and freedom \u2014 max severity: 2\n- [2] No explicit search commit control visible for users who avoid implicit Enter behavior \u2014 add visible Search CTA and cancel/clear affordance.\n\n##### H4 Consistency and standards \u2014 max severity: 2\n- [2] Action control heights vary significantly (36px header vs 20px feed controls), weakening predictable clickability standards \u2014 normalize interactive sizing tiers.\n\n##### H5 Error prevention \u2014 max severity: 3\n- [3] Users can enter text without clear prevention of no-op submission path \u2014 provide explicit commit affordance and inline guidance to prevent dead-end behavior.\n\n##### H6 Recognition rather than recall \u2014 max severity: 2\n- [2] Users must recall/guess whether Enter submits and what voice/image icons do in relation to text query \u2014 add labels/tooltips and explicit submit cue.\n\n##### H7 Flexibility and efficiency of use \u2014 max severity: 1\n- [1] Quick shortcuts support efficiency; however, search power features are under-signaled.\n\n##### H8 Aesthetic and minimalist design \u2014 max severity: 1\n- [1] Overall visual hierarchy is clean; minor clutter risk from dense mixed modules near hero.\n\n##### H9 Help users recognize, diagnose, recover from errors \u2014 max severity: 2\n- [2] No visible error/help path for failed or null search submission in evaluated state \u2014 add inline failure and retry messaging.\n\n##### H10 Help and documentation \u2014 max severity: 1\n- [1] Feedback button exists, but in-context search help is minimal.\n\n#### What wasn't evaluated\n\n- Accessibility deep compliance (WCAG-specific)  \n- Multi-state runtime behaviors beyond supplied capture contract  \n- True search results page behavior (not available in provided interactives)\n\n#### Reproducibility\n\n- Evidence sources: provided `page.png`, `interactives.json`, `page_meta.json`, and evaluator references.  \n- Viewport/premise used: 1440\u00d7900, mouse, start pointer center, carry-over policy.\n",
+  "coverageNotes": [
+    "Context gate treated as confirmed per prompt: consumer discovery start page, imagery in scope, custom responsive system.",
+    "Captured screenshot and provided geometry are consistent enough for heuristic and partial predictive analysis.",
+    "Selected task path cannot be fully executed from provided interactives: no explicit search submission target and no resolved search-result recommendation target.",
+    "Predictive outputs are therefore limited to reachable pre-submit steps; end-to-end task timing is intentionally withheld.",
+    "Findings prioritize severity 2+ and task-blocking issues, capped to highest-priority set."
+  ],
+  "findings": [
+    {
+      "id": "usability-001",
+      "title": "Add an explicit search submit action",
+      "element": "Top search module (centered search bar in first fold)",
+      "severity": "Critical",
+      "summary": "The chosen journey is blocked because typing is possible but a concrete submit action is not represented in captured interactives.",
+      "evidence": "interactives.json lists textbox plus Voice/Image buttons, but no 'Search' submit control; selected task requires query execution before opening a recommended story.",
+      "recommendation": "Add a primary 'Search' button adjacent to the input and support Enter submission with visible acknowledgement.",
+      "personaImpact": "Primary consumer users cannot reliably complete the intended search-first journey.",
+      "conceptImpact": "Blocks the core value hypothesis of discovery via active search."
+    },
+    {
+      "id": "usability-002",
+      "title": "Expose result-story targets as semantic interactives",
+      "element": "Recommended content cards (hero story and trending/article tiles)",
+      "severity": "High",
+      "summary": "Story-opening targets are visually present but not reliably represented as actionable recommendation interactives in the provided contract.",
+      "evidence": "Screenshot shows multiple story cards; interactives list mostly nav/search utilities plus section buttons, without clear card link/button entries for recommendation opening.",
+      "recommendation": "Ensure each recommendation tile is a semantic <a> or <button> with accessible name and stable selector.",
+      "personaImpact": "Users may hesitate or fail to open content despite apparent card affordance.",
+      "conceptImpact": "Weakens conversion from discovery to content engagement."
+    },
+    {
+      "id": "usability-003",
+      "title": "Raise undersized feed action controls to minimum target height",
+      "element": "Section controls near 'Trending articles' and lower feed ('See more', 'Hide')",
+      "severity": "High",
+      "summary": "High-frequency continuation controls are only 20px tall, below recommended mouse minimum.",
+      "evidence": "See more: 81.375\u00d720; Hide: 44.90625\u00d720 from interactives.json; thresholds.md recommends 24px minimum (16px absolute).",
+      "recommendation": "Increase these controls to at least 24px height (prefer 32px+ for repeated actions).",
+      "personaImpact": "Increases miss-click risk and discourages deeper browsing.",
+      "conceptImpact": "Reduces smooth feed exploration."
+    },
+    {
+      "id": "usability-004",
+      "title": "Convert near-edge utility buttons to true edge-anchored targets",
+      "element": "Top-right header controls ('Change text size', 'Open settings')",
+      "severity": "Medium",
+      "summary": "Controls are near the top edge but not edge-anchored, missing a free Fitts efficiency gain.",
+      "evidence": "Both controls show near_edge:[top] and edge_anchored:null in interactives.json.",
+      "recommendation": "Make hit areas flush to top edge while preserving visual inset inside the button.",
+      "personaImpact": "Slight but repeated acquisition cost for utility actions.",
+      "conceptImpact": "Minor efficiency loss in frequent header interactions."
+    },
+    {
+      "id": "usability-005",
+      "title": "Clarify text-search vs voice/image action model",
+      "element": "Search bar trailing icon cluster",
+      "severity": "High",
+      "summary": "The search control set creates ambiguity about how a typed query is executed.",
+      "evidence": "Visible controls are textbox + voice + image; no explicit text-submit affordance appears in interactive map.",
+      "recommendation": "Add labeled Search CTA and helper cue ('Press Enter to search') with clear icon tooltips.",
+      "personaImpact": "New or cautious users spend extra decision time and may stall.",
+      "conceptImpact": "Undermines first-action confidence in discovery workflow."
+    },
+    {
+      "id": "usability-006",
+      "title": "Provide immediate search status feedback states",
+      "element": "Search interaction state and above-the-fold results context",
+      "severity": "High",
+      "summary": "No verifiable system-status transition is captured for search execution.",
+      "evidence": "No submit target/result-state interactives available; H1 feedback timing expectation (<200ms acknowledgement) cannot be satisfied from current contract.",
+      "recommendation": "Implement visible pending/success/empty/error states tied to search submission.",
+      "personaImpact": "Users cannot tell whether their action worked or failed.",
+      "conceptImpact": "Introduces trust and responsiveness friction."
+    },
+    {
+      "id": "usability-007",
+      "title": "Replace shorthand-prefixed shortcut labels with plain names",
+      "element": "Shortcut row beneath search (Mail/Calendar/Docs/Photos/News/Weather/Add)",
+      "severity": "Medium",
+      "summary": "Prefixed labels like 'MMail' and 'CCalendar' add avoidable recognition overhead.",
+      "evidence": "Accessible names in interactives include prefixed forms (MMail, CCalendar, DDocs, etc.), which are nonstandard language forms.",
+      "recommendation": "Use conventional labels ('Mail', 'Calendar', etc.) and keep initial glyphs visual-only.",
+      "personaImpact": "First-time users take longer to parse shortcuts.",
+      "conceptImpact": "Adds friction to quick-launch behavior."
+    },
+    {
+      "id": "usability-008",
+      "title": "Increase prominence of continuation CTA in article feed",
+      "element": "'See more' control at right edge of Trending articles section",
+      "severity": "Medium",
+      "summary": "A key exploration action has low visual weight and small hit area relative to surrounding cards.",
+      "evidence": "Control is small text button (81\u00d720) amidst large, highly salient cards in screenshot.",
+      "recommendation": "Style as standard secondary button with larger hitbox and stronger contrast/hierarchy.",
+      "personaImpact": "Users may not continue browsing despite intent.",
+      "conceptImpact": "Limits depth of discovery sessions."
+    }
+  ]
+}

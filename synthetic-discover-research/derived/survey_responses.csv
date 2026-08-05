@@ -1,0 +1,151 @@
+respondent_id,user_id,usage_frequency,primary_goal,relevance_satisfaction_1_5,recommendation_trust_1_5,content_overload_1_5,search_preference_1_5,browse_preference_1_5,personalization_comfort_1_5,control_priority_1_5,preferred_default,open_feedback
+R001,ORB-0015,Several times a week,search or open a known destination,4,3,5,5,2,4,4,Search and shortcuts,Recommendations are useful only when they do not get in the way of my task.
+R002,ORB-0132,Daily,browse recommendations and current topics,3,4,4,2,4,5,5,Personalized feed,I like discovering topics I would not have searched for.
+R003,ORB-0191,Daily,browse recommendations and current topics,4,4,4,4,5,5,4,Personalized feed,The feed gets repetitive when several cards cover the same story.
+R004,ORB-0098,Several times a week,search or open a known destination,4,2,3,4,3,3,5,Search and shortcuts,Recommendations are useful only when they do not get in the way of my task.
+R005,ORB-0043,A few times a week,use utilities and shortcuts,4,3,5,3,2,2,5,Minimal utilities,The page should stay quiet and predictable when I open a new tab.
+R006,ORB-0227,Several times a week,search or open a known destination,4,3,3,5,3,3,5,Search and shortcuts,Put search and my shortcuts first.
+R007,ORB-0105,A few times a week,use utilities and shortcuts,2,2,5,3,1,3,5,Minimal utilities,The page should stay quiet and predictable when I open a new tab.
+R008,ORB-0266,Several times a week,search or open a known destination,4,4,3,4,3,3,4,Search and shortcuts,Recommendations are useful only when they do not get in the way of my task.
+R009,ORB-0269,Several times a week,search or open a known destination,4,4,5,5,3,2,4,Search and shortcuts,I want the answer or destination without scrolling through a feed.
+R010,ORB-0275,A few times a week,use utilities and shortcuts,3,2,3,2,1,1,5,Minimal utilities,Let me hide modules I never use.
+R011,ORB-0264,A few times a week,use utilities and shortcuts,3,1,5,3,3,2,4,Minimal utilities,"I mainly need shortcuts, weather, and a clean page."
+R012,ORB-0071,A few times a week,use utilities and shortcuts,3,1,5,3,2,3,5,Minimal utilities,"I mainly need shortcuts, weather, and a clean page."
+R013,ORB-0041,Several times a week,search or open a known destination,4,4,4,5,2,3,4,Search and shortcuts,Recommendations are useful only when they do not get in the way of my task.
+R014,ORB-0006,Daily,browse recommendations and current topics,3,2,5,1,5,5,3,Personalized feed,The feed gets repetitive when several cards cover the same story.
+R015,ORB-0267,Daily,browse recommendations and current topics,4,3,3,2,5,4,3,Personalized feed,The feed gets repetitive when several cards cover the same story.
+R016,ORB-0215,A few times a week,use utilities and shortcuts,3,2,5,4,1,3,4,Minimal utilities,Let me hide modules I never use.
+R017,ORB-0081,Several times a week,search or open a known destination,5,3,4,5,2,3,3,Search and shortcuts,Put search and my shortcuts first.
+R018,ORB-0012,Daily,browse recommendations and current topics,4,4,3,3,4,1,5,Personalized feed,The feed gets repetitive when several cards cover the same story.
+R019,ORB-0077,Daily,browse recommendations and current topics,4,3,3,2,5,4,3,Personalized feed,Show me why an article is recommended.
+R020,ORB-0251,Daily,browse recommendations and current topics,3,4,3,2,5,2,2,Personalized feed,I like discovering topics I would not have searched for.
+R021,ORB-0055,A few times a week,use utilities and shortcuts,4,3,4,3,1,2,4,Minimal utilities,Let me hide modules I never use.
+R022,ORB-0238,Daily,browse recommendations and current topics,4,3,3,1,4,4,2,Personalized feed,I like discovering topics I would not have searched for.
+R023,ORB-0198,Daily,browse recommendations and current topics,3,4,3,2,4,2,4,Personalized feed,I like discovering topics I would not have searched for.
+R024,ORB-0239,A few times a week,use utilities and shortcuts,3,2,4,2,2,2,4,Minimal utilities,The page should stay quiet and predictable when I open a new tab.
+R025,ORB-0164,Several times a week,search or open a known destination,4,2,4,4,2,2,4,Search and shortcuts,Put search and my shortcuts first.
+R026,ORB-0152,Several times a week,search or open a known destination,5,3,2,5,2,4,5,Search and shortcuts,I want the answer or destination without scrolling through a feed.
+R027,ORB-0236,A few times a week,use utilities and shortcuts,3,3,4,3,3,4,5,Minimal utilities,"I mainly need shortcuts, weather, and a clean page."
+R028,ORB-0018,Daily,browse recommendations and current topics,5,5,2,3,5,3,3,Personalized feed,I like discovering topics I would not have searched for.
+R029,ORB-0219,Daily,browse recommendations and current topics,4,5,3,2,5,3,3,Personalized feed,Show me why an article is recommended.
+R030,ORB-0026,Several times a week,search or open a known destination,3,2,4,5,2,2,4,Search and shortcuts,Recommendations are useful only when they do not get in the way of my task.
+R031,ORB-0150,Daily,browse recommendations and current topics,5,3,4,3,5,4,3,Personalized feed,The feed gets repetitive when several cards cover the same story.
+R032,ORB-0115,Several times a week,search or open a known destination,3,2,4,4,3,3,4,Search and shortcuts,I want the answer or destination without scrolling through a feed.
+R033,ORB-0185,A few times a week,use utilities and shortcuts,3,2,4,2,2,3,5,Minimal utilities,"I mainly need shortcuts, weather, and a clean page."
+R034,ORB-0095,Daily,browse recommendations and current topics,5,3,3,4,4,3,5,Personalized feed,Show me why an article is recommended.
+R035,ORB-0200,Daily,browse recommendations and current topics,3,4,2,3,4,5,3,Personalized feed,The feed gets repetitive when several cards cover the same story.
+R036,ORB-0110,A few times a week,use utilities and shortcuts,4,3,5,1,2,1,5,Minimal utilities,"I mainly need shortcuts, weather, and a clean page."
+R037,ORB-0113,Daily,browse recommendations and current topics,5,4,2,3,5,4,4,Personalized feed,Show me why an article is recommended.
+R038,ORB-0290,A few times a week,use utilities and shortcuts,3,1,4,3,2,2,4,Minimal utilities,"I mainly need shortcuts, weather, and a clean page."
+R039,ORB-0124,A few times a week,use utilities and shortcuts,4,1,4,3,2,2,5,Minimal utilities,Let me hide modules I never use.
+R040,ORB-0141,Several times a week,search or open a known destination,3,4,3,4,2,1,3,Search and shortcuts,Recommendations are useful only when they do not get in the way of my task.
+R041,ORB-0045,A few times a week,use utilities and shortcuts,2,3,4,3,3,3,5,Minimal utilities,"I mainly need shortcuts, weather, and a clean page."
+R042,ORB-0069,A few times a week,use utilities and shortcuts,3,2,4,4,2,3,4,Minimal utilities,The page should stay quiet and predictable when I open a new tab.
+R043,ORB-0258,Daily,browse recommendations and current topics,5,4,3,2,4,5,3,Personalized feed,The feed gets repetitive when several cards cover the same story.
+R044,ORB-0213,Several times a week,search or open a known destination,2,3,4,4,4,3,4,Search and shortcuts,Recommendations are useful only when they do not get in the way of my task.
+R045,ORB-0100,Daily,browse recommendations and current topics,4,4,3,3,4,4,3,Personalized feed,The feed gets repetitive when several cards cover the same story.
+R046,ORB-0299,Daily,browse recommendations and current topics,5,4,4,3,4,3,4,Personalized feed,Show me why an article is recommended.
+R047,ORB-0011,Daily,browse recommendations and current topics,4,3,4,3,5,5,4,Personalized feed,Show me why an article is recommended.
+R048,ORB-0102,Several times a week,search or open a known destination,4,4,4,5,2,2,5,Search and shortcuts,Recommendations are useful only when they do not get in the way of my task.
+R049,ORB-0140,A few times a week,use utilities and shortcuts,2,3,5,2,1,2,5,Minimal utilities,Let me hide modules I never use.
+R050,ORB-0189,A few times a week,use utilities and shortcuts,4,3,5,2,2,2,4,Minimal utilities,The page should stay quiet and predictable when I open a new tab.
+R051,ORB-0165,Daily,browse recommendations and current topics,4,3,2,2,5,4,3,Personalized feed,I like discovering topics I would not have searched for.
+R052,ORB-0286,Daily,browse recommendations and current topics,2,3,2,3,4,3,4,Personalized feed,I like discovering topics I would not have searched for.
+R053,ORB-0214,Several times a week,search or open a known destination,3,3,3,4,3,3,3,Search and shortcuts,Recommendations are useful only when they do not get in the way of my task.
+R054,ORB-0133,Several times a week,search or open a known destination,2,3,3,4,3,2,4,Search and shortcuts,I want the answer or destination without scrolling through a feed.
+R055,ORB-0116,Several times a week,search or open a known destination,4,3,4,5,2,4,4,Search and shortcuts,Recommendations are useful only when they do not get in the way of my task.
+R056,ORB-0202,Several times a week,search or open a known destination,4,2,5,5,2,2,5,Search and shortcuts,I want the answer or destination without scrolling through a feed.
+R057,ORB-0022,Several times a week,search or open a known destination,5,2,4,4,3,3,5,Search and shortcuts,Recommendations are useful only when they do not get in the way of my task.
+R058,ORB-0154,Several times a week,search or open a known destination,4,3,3,5,3,4,4,Search and shortcuts,Recommendations are useful only when they do not get in the way of my task.
+R059,ORB-0294,Several times a week,search or open a known destination,5,3,3,5,2,2,4,Search and shortcuts,Put search and my shortcuts first.
+R060,ORB-0090,Daily,browse recommendations and current topics,4,4,1,2,5,5,3,Personalized feed,I like discovering topics I would not have searched for.
+R061,ORB-0181,Several times a week,search or open a known destination,3,2,4,4,1,4,5,Search and shortcuts,I want the answer or destination without scrolling through a feed.
+R062,ORB-0037,Several times a week,search or open a known destination,2,3,5,4,3,3,4,Search and shortcuts,Recommendations are useful only when they do not get in the way of my task.
+R063,ORB-0237,Daily,browse recommendations and current topics,3,3,2,3,5,5,4,Personalized feed,Show me why an article is recommended.
+R064,ORB-0108,A few times a week,use utilities and shortcuts,3,3,4,3,1,3,5,Minimal utilities,The page should stay quiet and predictable when I open a new tab.
+R065,ORB-0279,Several times a week,search or open a known destination,5,2,4,5,1,2,5,Search and shortcuts,Put search and my shortcuts first.
+R066,ORB-0226,Daily,browse recommendations and current topics,3,5,4,2,5,5,4,Personalized feed,I like discovering topics I would not have searched for.
+R067,ORB-0207,Several times a week,search or open a known destination,4,4,3,5,2,2,4,Search and shortcuts,I want the answer or destination without scrolling through a feed.
+R068,ORB-0048,Several times a week,search or open a known destination,3,3,4,4,3,4,4,Search and shortcuts,I want the answer or destination without scrolling through a feed.
+R069,ORB-0263,A few times a week,use utilities and shortcuts,3,3,5,3,1,3,4,Minimal utilities,Let me hide modules I never use.
+R070,ORB-0042,Daily,browse recommendations and current topics,4,3,2,2,5,2,4,Personalized feed,Show me why an article is recommended.
+R071,ORB-0223,Daily,browse recommendations and current topics,3,4,4,1,5,3,4,Personalized feed,I like discovering topics I would not have searched for.
+R072,ORB-0020,Several times a week,search or open a known destination,2,4,3,5,2,4,4,Search and shortcuts,Recommendations are useful only when they do not get in the way of my task.
+R073,ORB-0052,Daily,browse recommendations and current topics,4,5,2,3,5,4,4,Personalized feed,I like discovering topics I would not have searched for.
+R074,ORB-0084,Several times a week,search or open a known destination,5,3,3,5,3,3,3,Search and shortcuts,Put search and my shortcuts first.
+R075,ORB-0242,A few times a week,use utilities and shortcuts,3,3,5,2,2,4,5,Minimal utilities,"I mainly need shortcuts, weather, and a clean page."
+R076,ORB-0186,A few times a week,use utilities and shortcuts,4,1,5,3,3,1,5,Minimal utilities,"I mainly need shortcuts, weather, and a clean page."
+R077,ORB-0292,Several times a week,search or open a known destination,4,3,4,4,2,4,4,Search and shortcuts,Recommendations are useful only when they do not get in the way of my task.
+R078,ORB-0225,Several times a week,search or open a known destination,3,2,5,5,3,1,5,Search and shortcuts,I want the answer or destination without scrolling through a feed.
+R079,ORB-0228,Daily,browse recommendations and current topics,3,4,4,3,5,5,4,Personalized feed,Show me why an article is recommended.
+R080,ORB-0103,A few times a week,use utilities and shortcuts,3,3,5,1,2,1,4,Minimal utilities,Let me hide modules I never use.
+R081,ORB-0282,Daily,browse recommendations and current topics,3,3,2,2,4,3,4,Personalized feed,I like discovering topics I would not have searched for.
+R082,ORB-0125,Daily,browse recommendations and current topics,4,4,4,2,4,4,2,Personalized feed,Show me why an article is recommended.
+R083,ORB-0235,Several times a week,search or open a known destination,4,3,3,5,2,4,4,Search and shortcuts,Recommendations are useful only when they do not get in the way of my task.
+R084,ORB-0093,Several times a week,search or open a known destination,2,3,5,5,3,3,5,Search and shortcuts,Put search and my shortcuts first.
+R085,ORB-0232,Daily,browse recommendations and current topics,4,4,3,2,5,4,4,Personalized feed,The feed gets repetitive when several cards cover the same story.
+R086,ORB-0248,Several times a week,search or open a known destination,4,4,4,5,2,3,4,Search and shortcuts,I want the answer or destination without scrolling through a feed.
+R087,ORB-0241,A few times a week,use utilities and shortcuts,3,2,5,4,2,2,5,Minimal utilities,"I mainly need shortcuts, weather, and a clean page."
+R088,ORB-0222,Several times a week,search or open a known destination,3,4,4,5,2,3,4,Search and shortcuts,I want the answer or destination without scrolling through a feed.
+R089,ORB-0190,A few times a week,use utilities and shortcuts,3,3,5,3,2,1,5,Minimal utilities,"I mainly need shortcuts, weather, and a clean page."
+R090,ORB-0070,Daily,browse recommendations and current topics,3,5,2,2,4,5,3,Personalized feed,I like discovering topics I would not have searched for.
+R091,ORB-0106,Several times a week,search or open a known destination,4,3,4,4,2,2,4,Search and shortcuts,Put search and my shortcuts first.
+R092,ORB-0183,Several times a week,search or open a known destination,3,2,2,5,4,1,4,Search and shortcuts,Put search and my shortcuts first.
+R093,ORB-0096,A few times a week,use utilities and shortcuts,3,3,4,2,3,2,5,Minimal utilities,Let me hide modules I never use.
+R094,ORB-0257,Daily,browse recommendations and current topics,4,5,2,3,4,3,3,Personalized feed,The feed gets repetitive when several cards cover the same story.
+R095,ORB-0192,Several times a week,search or open a known destination,4,3,4,4,2,3,5,Search and shortcuts,Recommendations are useful only when they do not get in the way of my task.
+R096,ORB-0062,Several times a week,search or open a known destination,4,2,4,5,2,3,3,Search and shortcuts,I want the answer or destination without scrolling through a feed.
+R097,ORB-0085,Daily,browse recommendations and current topics,4,3,3,3,5,4,4,Personalized feed,I like discovering topics I would not have searched for.
+R098,ORB-0137,A few times a week,use utilities and shortcuts,3,3,4,4,2,1,5,Minimal utilities,"I mainly need shortcuts, weather, and a clean page."
+R099,ORB-0199,Several times a week,search or open a known destination,3,4,4,5,3,3,5,Search and shortcuts,Put search and my shortcuts first.
+R100,ORB-0075,Several times a week,search or open a known destination,3,3,4,5,3,2,4,Search and shortcuts,Recommendations are useful only when they do not get in the way of my task.
+R101,ORB-0147,Daily,browse recommendations and current topics,5,4,4,3,4,2,2,Personalized feed,I like discovering topics I would not have searched for.
+R102,ORB-0099,Daily,browse recommendations and current topics,4,4,2,2,5,3,4,Personalized feed,The feed gets repetitive when several cards cover the same story.
+R103,ORB-0218,A few times a week,use utilities and shortcuts,5,2,4,2,2,2,5,Minimal utilities,The page should stay quiet and predictable when I open a new tab.
+R104,ORB-0119,Daily,browse recommendations and current topics,3,5,5,2,5,5,4,Personalized feed,I like discovering topics I would not have searched for.
+R105,ORB-0144,Several times a week,search or open a known destination,3,3,4,5,2,3,4,Search and shortcuts,I want the answer or destination without scrolling through a feed.
+R106,ORB-0088,Daily,browse recommendations and current topics,3,4,3,3,5,4,3,Personalized feed,Show me why an article is recommended.
+R107,ORB-0001,Several times a week,search or open a known destination,4,4,3,5,1,2,4,Search and shortcuts,Put search and my shortcuts first.
+R108,ORB-0171,Daily,browse recommendations and current topics,4,5,3,4,4,3,4,Personalized feed,The feed gets repetitive when several cards cover the same story.
+R109,ORB-0249,Several times a week,search or open a known destination,5,1,4,5,2,3,5,Search and shortcuts,Recommendations are useful only when they do not get in the way of my task.
+R110,ORB-0038,Daily,browse recommendations and current topics,5,5,2,2,5,3,4,Personalized feed,The feed gets repetitive when several cards cover the same story.
+R111,ORB-0007,A few times a week,use utilities and shortcuts,4,4,3,3,2,2,5,Minimal utilities,"I mainly need shortcuts, weather, and a clean page."
+R112,ORB-0212,Several times a week,search or open a known destination,3,1,4,5,2,2,4,Search and shortcuts,Put search and my shortcuts first.
+R113,ORB-0254,A few times a week,use utilities and shortcuts,4,2,5,3,1,3,4,Minimal utilities,"I mainly need shortcuts, weather, and a clean page."
+R114,ORB-0025,Several times a week,search or open a known destination,4,2,4,5,2,3,5,Search and shortcuts,I want the answer or destination without scrolling through a feed.
+R115,ORB-0246,Several times a week,search or open a known destination,4,3,5,5,2,3,4,Search and shortcuts,Put search and my shortcuts first.
+R116,ORB-0261,Several times a week,search or open a known destination,2,2,4,5,2,3,4,Search and shortcuts,Recommendations are useful only when they do not get in the way of my task.
+R117,ORB-0182,Daily,browse recommendations and current topics,4,4,4,4,5,3,3,Personalized feed,The feed gets repetitive when several cards cover the same story.
+R118,ORB-0092,Several times a week,search or open a known destination,3,2,3,4,3,2,5,Search and shortcuts,I want the answer or destination without scrolling through a feed.
+R119,ORB-0255,Several times a week,search or open a known destination,4,3,4,5,3,3,5,Search and shortcuts,Put search and my shortcuts first.
+R120,ORB-0039,Daily,browse recommendations and current topics,3,4,4,2,5,3,3,Personalized feed,The feed gets repetitive when several cards cover the same story.
+R121,ORB-0203,A few times a week,use utilities and shortcuts,3,1,5,3,1,2,5,Minimal utilities,"I mainly need shortcuts, weather, and a clean page."
+R122,ORB-0004,Several times a week,search or open a known destination,5,4,5,5,2,3,5,Search and shortcuts,I want the answer or destination without scrolling through a feed.
+R123,ORB-0031,Several times a week,search or open a known destination,4,2,3,5,2,2,5,Search and shortcuts,Recommendations are useful only when they do not get in the way of my task.
+R124,ORB-0127,A few times a week,use utilities and shortcuts,3,3,5,3,2,1,5,Minimal utilities,The page should stay quiet and predictable when I open a new tab.
+R125,ORB-0178,Daily,browse recommendations and current topics,4,4,3,2,5,3,4,Personalized feed,Show me why an article is recommended.
+R126,ORB-0287,A few times a week,use utilities and shortcuts,3,2,3,2,2,3,5,Minimal utilities,Let me hide modules I never use.
+R127,ORB-0285,Several times a week,search or open a known destination,4,3,5,5,2,3,5,Search and shortcuts,Recommendations are useful only when they do not get in the way of my task.
+R128,ORB-0079,A few times a week,use utilities and shortcuts,3,3,3,3,2,3,5,Minimal utilities,"I mainly need shortcuts, weather, and a clean page."
+R129,ORB-0289,A few times a week,use utilities and shortcuts,4,2,4,3,1,3,5,Minimal utilities,The page should stay quiet and predictable when I open a new tab.
+R130,ORB-0019,Several times a week,search or open a known destination,4,3,4,5,2,2,4,Search and shortcuts,Recommendations are useful only when they do not get in the way of my task.
+R131,ORB-0179,Daily,browse recommendations and current topics,3,4,2,1,4,3,4,Personalized feed,Show me why an article is recommended.
+R132,ORB-0247,Daily,browse recommendations and current topics,3,4,3,1,4,4,5,Personalized feed,I like discovering topics I would not have searched for.
+R133,ORB-0030,Daily,browse recommendations and current topics,4,4,3,2,5,4,5,Personalized feed,The feed gets repetitive when several cards cover the same story.
+R134,ORB-0123,Several times a week,search or open a known destination,4,4,3,5,2,3,4,Search and shortcuts,Recommendations are useful only when they do not get in the way of my task.
+R135,ORB-0109,Daily,browse recommendations and current topics,5,4,3,2,5,4,3,Personalized feed,I like discovering topics I would not have searched for.
+R136,ORB-0047,Several times a week,search or open a known destination,4,2,3,4,2,3,5,Search and shortcuts,I want the answer or destination without scrolling through a feed.
+R137,ORB-0193,Daily,browse recommendations and current topics,3,5,2,1,5,4,4,Personalized feed,Show me why an article is recommended.
+R138,ORB-0139,Several times a week,search or open a known destination,4,3,4,5,2,3,4,Search and shortcuts,I want the answer or destination without scrolling through a feed.
+R139,ORB-0272,Daily,browse recommendations and current topics,3,3,4,2,5,5,4,Personalized feed,I like discovering topics I would not have searched for.
+R140,ORB-0027,A few times a week,use utilities and shortcuts,3,3,4,3,2,3,4,Minimal utilities,The page should stay quiet and predictable when I open a new tab.
+R141,ORB-0268,Daily,browse recommendations and current topics,4,2,4,2,4,5,3,Personalized feed,Show me why an article is recommended.
+R142,ORB-0256,A few times a week,use utilities and shortcuts,4,3,4,2,2,4,5,Minimal utilities,"I mainly need shortcuts, weather, and a clean page."
+R143,ORB-0009,A few times a week,use utilities and shortcuts,3,5,5,3,2,2,5,Minimal utilities,"I mainly need shortcuts, weather, and a clean page."
+R144,ORB-0204,Several times a week,search or open a known destination,4,4,4,5,2,3,4,Search and shortcuts,I want the answer or destination without scrolling through a feed.
+R145,ORB-0166,A few times a week,use utilities and shortcuts,3,2,4,2,2,3,5,Minimal utilities,"I mainly need shortcuts, weather, and a clean page."
+R146,ORB-0270,Several times a week,search or open a known destination,3,3,3,5,2,4,5,Search and shortcuts,Recommendations are useful only when they do not get in the way of my task.
+R147,ORB-0051,Several times a week,search or open a known destination,3,2,3,5,2,4,5,Search and shortcuts,Put search and my shortcuts first.
+R148,ORB-0233,Several times a week,search or open a known destination,5,2,3,4,2,5,4,Search and shortcuts,Put search and my shortcuts first.
+R149,ORB-0148,Daily,browse recommendations and current topics,4,4,3,2,5,4,4,Personalized feed,The feed gets repetitive when several cards cover the same story.
+R150,ORB-0061,Daily,browse recommendations and current topics,4,3,3,2,4,5,4,Personalized feed,The feed gets repetitive when several cards cover the same story.

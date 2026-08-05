@@ -1,0 +1,360 @@
+{
+  "source_path": "http://127.0.0.1:8000/api/html-artifacts/sample-orbit-discover/preview/index.html",
+  "audited_at": "2026-08-04T15:17:10.150369+00:00",
+  "audit_warnings": [],
+  "findings": [
+    {
+      "finding_id": "f001",
+      "rule_id": "flat-type-hierarchy",
+      "defect_type": "typography",
+      "severity": "defect",
+      "description": "Type-scale ratio between h4 (13px) and body (12px) is 1.08\u00d7 \u2014 below the 1.25\u00d7 healthy floor.",
+      "evidence": [
+        {
+          "level_a": "h4",
+          "size_a_px": 13.0,
+          "level_b": "body",
+          "size_b_px": 12.0,
+          "ratio": 1.083
+        }
+      ],
+      "affects_metrics": [
+        "m10"
+      ],
+      "fix_prescription": "Type-scale ratio between h4 (13px) and body (12px) is 1.08\u00d7 \u2014 below the 1.25\u00d7 healthy floor. Increase the larger step or reduce the smaller step to restore scanning hierarchy. Standard musical-interval ratios (1.25, 1.333, 1.5) are reliable starting points."
+    },
+    {
+      "finding_id": "f002",
+      "rule_id": "single-font-everywhere",
+      "defect_type": "typography",
+      "severity": "defect",
+      "description": "Only one font family (arial) is used across all text roles, with h1/h2/h3 all present.",
+      "evidence": [
+        {
+          "family": "arial",
+          "heading_levels_present": 3
+        }
+      ],
+      "affects_metrics": [
+        "m10",
+        "m33"
+      ],
+      "fix_prescription": "Only one font family is used across all roles. Pair a distinctive display font for headings with a body font (or use a single family in genuinely contrasting weights/scales \u2014 700 vs 400, 32px vs 14px \u2014 so hierarchy doesn't rest on family alone)."
+    },
+    {
+      "finding_id": "f003",
+      "rule_id": "tiny-body-text",
+      "defect_type": "typography",
+      "severity": "critical",
+      "description": "Body text median is 12.0px; 22 elements fall below the 14px desktop floor, with 7 below the 12px critical floor.",
+      "evidence": [
+        {
+          "element": "span",
+          "text_preview": "Mail",
+          "computed_font_size_px": 11
+        },
+        {
+          "element": "span",
+          "text_preview": "Calendar",
+          "computed_font_size_px": 11
+        },
+        {
+          "element": "span",
+          "text_preview": "Docs",
+          "computed_font_size_px": 11
+        },
+        {
+          "element": "span",
+          "text_preview": "Photos",
+          "computed_font_size_px": 11
+        },
+        {
+          "element": "span",
+          "text_preview": "News",
+          "computed_font_size_px": 11
+        },
+        {
+          "element": "span",
+          "text_preview": "Weather",
+          "computed_font_size_px": 11
+        },
+        {
+          "element": "span",
+          "text_preview": "Add",
+          "computed_font_size_px": 11
+        },
+        {
+          "element": "span.chip",
+          "text_preview": "Seattle 68\u00b0",
+          "computed_font_size_px": 12
+        }
+      ],
+      "affects_metrics": [
+        "m09"
+      ],
+      "fix_prescription": "Body text at 12px is below the 14px floor. Set body to \u226514px desktop / \u226516px ideal; never <12px. If this is intentional fine-print or footnote text, scope the small size to those roles via a `.fine-print` or similar class rather than letting it apply to primary body."
+    },
+    {
+      "finding_id": "f004",
+      "rule_id": "tight-line-height",
+      "defect_type": "typography",
+      "severity": "defect",
+      "description": "Body line-height ratio is 1.20 (below the 1.3\u00d7 floor).",
+      "evidence": [
+        {
+          "element": "div.brand",
+          "text_preview": "Orbit",
+          "font_size_px": 16,
+          "line_height_px": 19.2,
+          "ratio": 1.2
+        },
+        {
+          "element": "span",
+          "text_preview": "Mail",
+          "font_size_px": 11,
+          "line_height_px": 13.2,
+          "ratio": 1.2
+        },
+        {
+          "element": "span",
+          "text_preview": "Calendar",
+          "font_size_px": 11,
+          "line_height_px": 13.2,
+          "ratio": 1.2
+        },
+        {
+          "element": "span",
+          "text_preview": "Docs",
+          "font_size_px": 11,
+          "line_height_px": 13.2,
+          "ratio": 1.2
+        },
+        {
+          "element": "span",
+          "text_preview": "Photos",
+          "font_size_px": 11,
+          "line_height_px": 13.2,
+          "ratio": 1.2
+        },
+        {
+          "element": "span",
+          "text_preview": "News",
+          "font_size_px": 11,
+          "line_height_px": 13.2,
+          "ratio": 1.2
+        },
+        {
+          "element": "span",
+          "text_preview": "Weather",
+          "font_size_px": 11,
+          "line_height_px": 13.2,
+          "ratio": 1.2
+        },
+        {
+          "element": "span",
+          "text_preview": "Add",
+          "font_size_px": 11,
+          "line_height_px": 13.2,
+          "ratio": 1.2
+        }
+      ],
+      "affects_metrics": [
+        "m09"
+      ],
+      "fix_prescription": "Body line-height ratio is 1.20 (below the 1.3\u00d7 floor; 1.5\u20131.7 is healthy for body text). Increase to 1.5 for prose paragraphs; 1.4 for tightly-packed UI text."
+    },
+    {
+      "finding_id": "f005",
+      "rule_id": "low-contrast-text",
+      "defect_type": "color_contrast",
+      "severity": "critical",
+      "description": "3 text elements fail WCAG AA contrast (including critical failures below threshold).",
+      "evidence": [
+        {
+          "element": "span.meta",
+          "text_preview": "Field Notes \u00b7 38 min ago",
+          "color": "rgba(255, 255, 255, 0.78)",
+          "effective_bg": "rgb(243, 245, 248)",
+          "contrast_ratio": 1.09,
+          "threshold": 4.5,
+          "severity": "critical",
+          "font_size_px": 12
+        },
+        {
+          "element": "h2",
+          "text_preview": "How neighborhood gardens are changing the rhythm of city blocks",
+          "color": "rgb(255, 255, 255)",
+          "effective_bg": "rgb(243, 245, 248)",
+          "contrast_ratio": 1.09,
+          "threshold": 3.0,
+          "severity": "critical",
+          "font_size_px": 36
+        },
+        {
+          "element": "p",
+          "text_preview": "Residents are turning overlooked corners into shared spaces for food, shade, and conversation.",
+          "color": "rgba(255, 255, 255, 0.82)",
+          "effective_bg": "rgb(243, 245, 248)",
+          "contrast_ratio": 1.09,
+          "threshold": 4.5,
+          "severity": "critical",
+          "font_size_px": 16
+        }
+      ],
+      "affects_metrics": [
+        "m09"
+      ],
+      "fix_prescription": "Text contrast is below the WCAG AA floor. Darken the text color (or lighten the background) until the ratio meets 4.5:1 for body / 3:1 for large text. If the design intentionally uses muted text for de-emphasis, raise the contrast to at least the threshold and use weight/size for de-emphasis instead."
+    },
+    {
+      "finding_id": "f006",
+      "rule_id": "gray-on-color-bg",
+      "defect_type": "color_contrast",
+      "severity": "defect",
+      "description": "6 text elements use gray on a chromatic background.",
+      "evidence": [
+        {
+          "element": "span.meta",
+          "text_preview": "Field Notes \u00b7 38 min ago",
+          "color": "rgba(255, 255, 255, 0.78)",
+          "effective_bg": "rgb(243, 245, 248)"
+        },
+        {
+          "element": "h2",
+          "text_preview": "How neighborhood gardens are changing the rhythm of city blocks",
+          "color": "rgb(255, 255, 255)",
+          "effective_bg": "rgb(243, 245, 248)"
+        },
+        {
+          "element": "p",
+          "text_preview": "Residents are turning overlooked corners into shared spaces for food, shade, and conversation.",
+          "color": "rgba(255, 255, 255, 0.82)",
+          "effective_bg": "rgb(243, 245, 248)"
+        },
+        {
+          "element": "h3",
+          "text_preview": "Building a tiny workspace that feels generous",
+          "color": "rgb(255, 255, 255)",
+          "effective_bg": "rgb(32, 39, 50)"
+        },
+        {
+          "element": "h3",
+          "text_preview": "Three days by train through the mountain west",
+          "color": "rgb(255, 255, 255)",
+          "effective_bg": "rgb(32, 39, 50)"
+        },
+        {
+          "element": "h3",
+          "text_preview": "A week of quick summer dinners",
+          "color": "rgb(255, 255, 255)",
+          "effective_bg": "rgb(32, 39, 50)"
+        }
+      ],
+      "affects_metrics": [
+        "m09",
+        "m22"
+      ],
+      "fix_prescription": "Pure gray text on a colored background reads as washed out. Use a darker tone of the background's hue (lower L, preserve hue and chroma) or apply transparency to a tinted color. Pure gray belongs only on neutral surfaces."
+    },
+    {
+      "finding_id": "f007",
+      "rule_id": "dark-mode-glow-accents",
+      "defect_type": "color_contrast",
+      "severity": "defect",
+      "description": "3 dark-surface elements use chromatic box-shadows as decoration.",
+      "evidence": [
+        {
+          "element": "article.card.creator",
+          "box_shadow": "rgba(17, 24, 39, 0.12) 0px 1px 3px 0px",
+          "shadow_color": "rgba(17, 24, 39, 0.12)",
+          "effective_bg": "rgb(32, 39, 50)"
+        },
+        {
+          "element": "article.card.creator",
+          "box_shadow": "rgba(17, 24, 39, 0.12) 0px 1px 3px 0px",
+          "shadow_color": "rgba(17, 24, 39, 0.12)",
+          "effective_bg": "rgb(32, 39, 50)"
+        },
+        {
+          "element": "article.card.creator",
+          "box_shadow": "rgba(17, 24, 39, 0.12) 0px 1px 3px 0px",
+          "shadow_color": "rgba(17, 24, 39, 0.12)",
+          "effective_bg": "rgb(32, 39, 50)"
+        }
+      ],
+      "affects_metrics": [
+        "m19",
+        "m21"
+      ],
+      "fix_prescription": "Dark surface uses colored box-shadows as default decoration \u2014 the AI 'cool' look. Replace with soft neutral shadows, or scope colored glows to specific interactive states (focus, active) with semantic intent."
+    },
+    {
+      "finding_id": "f008",
+      "rule_id": "overused-font",
+      "defect_type": "system_economy",
+      "severity": "defect",
+      "description": "Primary font(s) are in the overused-defaults set: ['arial'].",
+      "evidence": [
+        {
+          "primary_body_font": "arial",
+          "primary_heading_font": "arial",
+          "flagged": [
+            "arial"
+          ]
+        }
+      ],
+      "affects_metrics": [
+        "m19",
+        "m31",
+        "m33"
+      ],
+      "fix_prescription": "Page uses ['arial'] \u2014 defaults found on millions of sites. Choose a distinctive face that fits the design's voice; pair with a complementary body face. (If the design system mandates Inter for body, keep it but introduce a distinctive display font for headings.)"
+    },
+    {
+      "finding_id": "f009",
+      "rule_id": "excessive-font-size-count",
+      "defect_type": "system_economy",
+      "severity": "defect",
+      "description": "Page uses 8 distinct font sizes ([11.0, 12.0, 13.0, 16.0, 18.0, 22.0, 36.0, 38.0]).",
+      "evidence": [
+        {
+          "distinct_count": 8,
+          "sizes_px": [
+            11.0,
+            12.0,
+            13.0,
+            16.0,
+            18.0,
+            22.0,
+            36.0,
+            38.0
+          ],
+          "text_element_count": 54
+        }
+      ],
+      "affects_metrics": [
+        "m33",
+        "m26"
+      ],
+      "fix_prescription": "Page uses 8 distinct font sizes. Healthy systems hold a small intentional type scale (4\u20136 sizes covering hero, h1, h2, h3, body, caption). Consolidate ad-hoc sizes into your declared scale; if some are deliberately separate (e.g., a hero scale distinct from page hierarchy), document them as named tokens."
+    }
+  ],
+  "summary": {
+    "total_findings": 9,
+    "total_audit_warnings": 0,
+    "by_defect_type": {
+      "typography": 4,
+      "color_contrast": 3,
+      "system_economy": 2
+    },
+    "by_severity": {
+      "defect": 7,
+      "critical": 2
+    },
+    "headings_scanned": 22,
+    "text_elements_scanned": 54,
+    "containers_scanned": 17,
+    "fonts_declared": 0,
+    "fonts_loaded": 0
+  }
+}

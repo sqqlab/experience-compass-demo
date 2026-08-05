@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      (() => {
+        const param = new URLSearchParams(window.location.search).get("scoutTheme");
+        const theme =
+          param || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Persona-grounded design, accessibility, taste, and usability review."
+    />
+    <title>Experience Compass</title>
+    <script type="module" crossorigin src="/experience-compass-demo/assets/index-DFe9InyH.js"></script>
+    <link rel="stylesheet" crossorigin href="/experience-compass-demo/assets/index-_RGJQjCV.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

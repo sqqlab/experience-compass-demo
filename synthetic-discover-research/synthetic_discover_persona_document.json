@@ -1,0 +1,157 @@
+{
+  "warning": "SYNTHETIC DEMO PERSONAS — NOT REAL USER RESEARCH — DO NOT USE FOR PRODUCT DECISIONS",
+  "persona_version": "sample-1.0",
+  "product": "Orbit Discover / Discover",
+  "prepared_for": "Design Companion sample-mode design review",
+  "reliability": {
+    "tier_shape": 1,
+    "display_label": "Synthetic fixture",
+    "basis": "Synthetic telemetry N=300, synthetic survey N=150, and 12 fictional interview transcripts.",
+    "caveat": "The evidence layers and labels mimic a Tier 1 workflow, but no empirical research occurred."
+  },
+  "clustering": {
+    "method": "K-Means fallback after the documented K-Medoids backend failed against NumPy 2",
+    "selected_k": 3,
+    "silhouette": 0.349,
+    "synthetic_control_adjusted_rand_index": 1.0
+  },
+  "personas": [
+    {
+      "id": "persona-curious-browser",
+      "name": "Avery, the Curious Browser",
+      "designation": "Primary",
+      "designation_rationale": "Primary for the Discover-page concept because this segment actively seeks serendipitous content discovery.",
+      "synthetic": true,
+      "reliabilityTier": 1,
+      "summary": "Browses the new-tab page without a fixed destination and wants fresh, varied recommendations with enough explanation to trust them.",
+      "goals": [
+        "Find one or two worthwhile stories without choosing a topic first",
+        "Understand why content is recommended",
+        "Explore varied sources without repetitive coverage"
+      ],
+      "scenarios": [
+        "Scan the page and open a worthwhile recommended story",
+        "Follow an interesting topic and see the feed respond",
+        "Reduce repetitive or irrelevant recommendations"
+      ],
+      "workflowContext": "Scans the feature story, trending module, and article grid; opens promising items in new tabs; uses search after a recommendation creates a question.",
+      "domainVocabulary": ["For you", "trending", "followed topics", "sources", "less like this"],
+      "behavioralPatterns": [
+        "High feed depth and article opens; expected varied content rather than duplicate coverage.",
+        "Search follows browsing; expected recommendations to create useful exploration paths.",
+        "Uses topic/source controls; expected visible and timely feed changes."
+      ],
+      "frustrations": [
+        "Expected variety → got repeated versions of the same story.",
+        "Expected understandable personalization → got recommendations with no visible reason.",
+        "Expected clear formats → article and video treatments can be hard to distinguish."
+      ],
+      "engagementProfile": {
+        "drivers": ["fresh topic variety", "transparent recommendation reasons"],
+        "barriers": ["repetitive feed", "unclear click targets"],
+        "retentionRisks": ["personalization bubble", "stale recommendations"]
+      },
+      "representativeQuote": "Show me why an article is recommended.",
+      "evidence": {
+        "telemetry": 300,
+        "segmentUsers": 104,
+        "survey": 52,
+        "interviews": 4
+      },
+      "updatedAt": "2026-08-04"
+    },
+    {
+      "id": "persona-task-first-seeker",
+      "name": "Jordan, the Task-First Seeker",
+      "designation": "Secondary",
+      "designation_rationale": "Largest behavioral segment, but discovery is secondary to fast search and navigation.",
+      "synthetic": true,
+      "reliabilityTier": 1,
+      "summary": "Opens a new tab with a destination or query already in mind and expects the page to accelerate that task without competing for attention.",
+      "goals": [
+        "Reach a known destination or answer in one action",
+        "Keep shortcuts stable and easy to scan",
+        "Prevent recommendations from interrupting task completion"
+      ],
+      "scenarios": [
+        "Search for a known topic and continue to results",
+        "Open a frequently used destination from a stable shortcut",
+        "Minimize the recommendation feed while preserving utilities"
+      ],
+      "workflowContext": "Starts with search or a memorized shortcut, checks utilities only when relevant, and browses recommendations occasionally after the primary task is complete.",
+      "domainVocabulary": ["search", "shortcuts", "recent sites", "recommendations", "settings"],
+      "behavioralPatterns": [
+        "High search and quick-link usage; expected immediate navigation.",
+        "Low-to-moderate feed depth; expected content below task tools.",
+        "Frequently hides shorts; expected the preference to persist."
+      ],
+      "frustrations": [
+        "Expected a fast launchpad → got a content feed competing with the primary task.",
+        "Expected stable shortcuts → layout changes disrupt muscle memory.",
+        "Expected sponsored content to be distinct → promotional cards resemble recommendations."
+      ],
+      "engagementProfile": {
+        "drivers": ["fast search", "stable shortcuts"],
+        "barriers": ["visual competition", "lost layout preferences"],
+        "retentionRisks": ["using browser chrome or bookmarks instead"]
+      },
+      "representativeQuote": "I already know where I am going.",
+      "evidence": {
+        "telemetry": 300,
+        "segmentUsers": 136,
+        "survey": 67,
+        "interviews": 4
+      },
+      "updatedAt": "2026-08-04"
+    },
+    {
+      "id": "persona-utility-minimalist",
+      "name": "Sam, the Utility Minimalist",
+      "designation": "Negative",
+      "designation_rationale": "The content-heavy Discover default conflicts with this segment's preference for a quiet utility page; serve through configuration rather than optimize the default feed for them.",
+      "synthetic": true,
+      "reliabilityTier": 1,
+      "summary": "Uses the new-tab page as a predictable utility surface and wants control over modules, larger text, and a minimal default.",
+      "goals": [
+        "See a small stable set of utilities",
+        "Hide unused or distracting modules",
+        "Preserve accessibility and layout choices"
+      ],
+      "scenarios": [
+        "Open a fixed shortcut from a predictable position",
+        "Configure a minimal page with larger text",
+        "Check weather without entering the content feed"
+      ],
+      "workflowContext": "Glances at shortcuts and weather, rarely enters the feed, and expects configuration to persist indefinitely.",
+      "domainVocabulary": ["shortcuts", "search", "weather", "minimal layout", "hide"],
+      "behavioralPatterns": [
+        "High quick-link use and low article engagement; expected utility-first hierarchy.",
+        "High hide-shorts and settings use; expected direct module controls.",
+        "Short sessions; expected one-glance completion."
+      ],
+      "frustrations": [
+        "Expected a personal launchpad → got a generalized content portal.",
+        "Expected direct module controls → got scattered preferences.",
+        "Expected preferences to persist → layout changes reduce trust."
+      ],
+      "engagementProfile": {
+        "drivers": ["predictable utility layout", "persistent controls"],
+        "barriers": ["dense feed", "motion and visual noise"],
+        "retentionRisks": ["switching to a blank or extension-provided new tab"]
+      },
+      "representativeQuote": "One glance, one click, no cleanup.",
+      "evidence": {
+        "telemetry": 300,
+        "segmentUsers": 60,
+        "survey": 31,
+        "interviews": 4
+      },
+      "updatedAt": "2026-08-04"
+    }
+  ],
+  "research_gaps": [
+    "All evidence is synthetic; validate every persona with real telemetry and interviews.",
+    "Recommendation transparency and source-control needs require concept testing.",
+    "Accessibility needs are illustrative and not representative of disabled users."
+  ]
+}

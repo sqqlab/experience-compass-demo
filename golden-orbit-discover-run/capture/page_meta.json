@@ -1,0 +1,12 @@
+{
+  "url": "http://127.0.0.1:8000/api/html-artifacts/sample-orbit-discover/preview/index.html",
+  "title": "Orbit Discover",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "device_pixel_ratio": 1.0,
+  "status": 200,
+  "wait_until": "load",
+  "interactive_count": 15
+}

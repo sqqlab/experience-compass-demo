@@ -5,9 +5,21 @@
     <script>
       (() => {
         const param = new URLSearchParams(window.location.search).get("scoutTheme");
+        let stored = null;
+        try {
+          stored = localStorage.getItem("experience-compass:theme");
+        } catch (error) {
+          stored = null;
+        }
+        const mode = param || stored || "system";
         const theme =
-          param || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+          mode === "system"
+            ? window.matchMedia("(prefers-color-scheme: dark)").matches
+              ? "dark"
+              : "light"
+            : mode;
         document.documentElement.setAttribute("data-theme", theme);
+        document.documentElement.setAttribute("data-theme-mode", mode);
       })();
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -16,8 +28,8 @@
       content="Persona-grounded design, accessibility, taste, and usability review."
     />
     <title>Experience Compass</title>
-    <script type="module" crossorigin src="/experience-compass-demo/assets/index-DN0iATJe.js"></script>
-    <link rel="stylesheet" crossorigin href="/experience-compass-demo/assets/index-Ce0lZdcs.css">
+    <script type="module" crossorigin src="/experience-compass-demo/assets/index-BILG8vP4.js"></script>
+    <link rel="stylesheet" crossorigin href="/experience-compass-demo/assets/index-DHvMQDi1.css">
   </head>
   <body>
     <div id="root"></div>
